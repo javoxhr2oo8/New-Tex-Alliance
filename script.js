@@ -405,6 +405,7 @@
   /* ================= Catalog: built from products.json ================= */
   const ICON_ARROW = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   const ICON_PHONE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>';
+  const ICON_PHOTOS = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="14" height="14" rx="3"/><path d="M7 3h11a3 3 0 0 1 3 3v11"/></svg>';
   const PHONE = 'tel:+998977517886';
   const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
   const pad2 = n => String(n).padStart(2, '0');
@@ -430,9 +431,15 @@
       const l = tr(s.label), v = tr(s.value);
       return l || v ? `<div>${tag('dt', '', l)}${tag('dd', '', v)}</div>` : '';
     }).join('');
+    const extra = (item.gallery || []).map(g => typeof g === 'string' ? { image: g, thumb: g } : g)
+      .filter(g => g && (g.image || g.thumb));
+    const photos = [{ full: image, thumb }].concat(extra.map(g => ({ full: g.image || g.thumb, thumb: g.thumb || g.image })));
+    const multi = photos.length > 1;
     return `<article class="card">
-          <button class="card-media" type="button" data-full="${esc(image)}" aria-label="${label}">
-            <img src="${esc(thumb)}" alt="${label}" loading="lazy" decoding="async">
+          <button class="card-media${multi ? ' card-media--multi' : ''}" type="button" data-full="${esc(image)}"${multi ? ` data-photos="${esc(JSON.stringify(photos))}"` : ''} aria-label="${label}">
+            <img src="${esc(thumb)}" alt="${label}" loading="lazy" decoding="async">${multi ? `
+            <img class="card-media-alt" src="${esc(photos[1].thumb)}" alt="" loading="lazy" decoding="async">
+            <span class="card-photos" aria-hidden="true">${ICON_PHOTOS}${photos.length}</span>` : ''}
             <span class="card-index" aria-hidden="true">${pad2(i + 1)}<small>/${pad2(total)}</small></span>
           </button>
           <div class="card-body">
@@ -496,7 +503,41 @@
         </div>`;
   }
 
+  /* ================= Mobile: category chips stay pinned under the header ================= */
+  const catNav = document.querySelector('.cat-nav');
+  const catTrack = catNav && catNav.querySelector('.cat-nav-track');
+  let catNavTop = 0;
+  function layoutCatNav() {
+    if (!catNav || !catTrack) return;
+    if (window.innerWidth >= 1100) {
+      catNav.classList.remove('is-stuck');
+      document.documentElement.style.scrollPaddingTop = '';
+      return;
+    }
+    const navH = stickyNav ? stickyNav.offsetHeight : 0;
+    // поиск уезжает под шапку, на экране остаётся только полоска категорий
+    catNavTop = navH - catTrack.offsetTop;
+    catNav.style.setProperty('--cat-nav-top', catNavTop + 'px');
+    document.documentElement.style.scrollPaddingTop = (navH + catTrack.offsetHeight + 12) + 'px';
+    checkCatNavStuck();
+  }
+  function checkCatNavStuck() {
+    if (!catNav || window.innerWidth >= 1100) return;
+    catNav.classList.toggle('is-stuck', catNav.getBoundingClientRect().top <= catNavTop + 0.5);
+  }
+  if (catNav) {
+    let catTicking = false;
+    window.addEventListener('scroll', () => {
+      if (catTicking) return;
+      catTicking = true;
+      requestAnimationFrame(() => { catTicking = false; checkCatNavStuck(); });
+    }, { passive: true });
+    window.addEventListener('resize', layoutCatNav, { passive: true });
+    layoutCatNav();
+  }
+
   function initCatalog() {
+    layoutCatNav();
     // русский текст карточек — чтобы поиск по-русски работал на любом языке
     document.querySelectorAll('.card').forEach(c => { c.dataset.ru = c.textContent.toLowerCase(); });
 
@@ -624,30 +665,43 @@
   if (lb && typeof lb.showModal === 'function') {
     const lbImg = lb.querySelector('.lb-img');
     const lbCaption = lb.querySelector('.lb-caption');
+    // group: [{ full, preview, alt, title }]
     let group = [];
     let idx = 0;
 
     const show = i => {
       idx = (i + group.length) % group.length;
-      const btn = group[idx];
-      const thumb = btn.querySelector('img');
-      lbImg.src = thumb.currentSrc || thumb.src; // instant preview
+      const it = group[idx];
+      lbImg.src = it.preview || it.full; // instant preview
       const full = new Image();
-      full.onload = () => { if (group[idx] === btn) lbImg.src = full.src; };
-      full.src = btn.dataset.full;
-      lbImg.alt = thumb.alt;
-      const title = btn.closest('.card').querySelector('h3');
-      lbCaption.textContent = `${title ? title.textContent + ' · ' : ''}${idx + 1} / ${group.length}`;
+      full.onload = () => { if (group[idx] === it) lbImg.src = full.src; };
+      full.src = it.full;
+      lbImg.alt = it.alt;
+      lbCaption.textContent = `${it.title ? it.title + ' · ' : ''}${idx + 1} / ${group.length}`;
       const multi = group.length > 1;
       lb.querySelector('.lb-prev').hidden = !multi;
       lb.querySelector('.lb-next').hidden = !multi;
     };
 
+    const fromButton = btn => {
+      const img = btn.querySelector('img');
+      const h3 = btn.closest('.card').querySelector('h3');
+      return { full: btn.dataset.full, preview: img.currentSrc || img.src, alt: img.alt, title: h3 ? h3.textContent : '' };
+    };
+
     document.querySelector('main').addEventListener('click', e => {
       const btn = e.target.closest('.card-media');
       if (!btn) return;
-      group = Array.from(btn.closest('.products-grid').querySelectorAll('.card-media')).filter(b => !b.closest('.card').hidden);
-      show(group.indexOf(btn));
+      if (btn.dataset.photos) {
+        // у товара несколько фото — листаем только их
+        const base = fromButton(btn);
+        group = JSON.parse(btn.dataset.photos).map(p => ({ full: p.full, preview: p.thumb, alt: base.alt, title: base.title }));
+        show(0);
+      } else {
+        const btns = Array.from(btn.closest('.products-grid').querySelectorAll('.card-media')).filter(b => !b.closest('.card').hidden);
+        group = btns.map(fromButton);
+        show(btns.indexOf(btn));
+      }
       lb.showModal();
       document.body.style.overflow = 'hidden';
     });
