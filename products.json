@@ -1,0 +1,739 @@
+{
+  "_инструкция": [
+    "Каталог сайта. Чтобы добавить товар — скопируйте любой блок { ... } внутри items нужного раздела и поменяйте текст.",
+    "Текст можно писать на 4 языках {\"ru\":..., \"uz\":..., \"zh\":..., \"en\":...} или одной строкой, если он одинаковый на всех языках (например \"ABCE\").",
+    "Если перевода нет — будет показан русский текст.",
+    "image — большое фото (открывается по клику), thumb — маленькое для карточки (можно не указывать, тогда берётся image).",
+    "kicker — маленькая красная надпись над названием, desc — описание, specs — плашки характеристик, note — красная пометка внизу (необязательно).",
+    "layout раздела: \"poster\" — вертикальные фото 2:3, \"photo\" — квадратные фото на белом фоне.",
+    "Новый раздел — скопируйте целый раздел { \"id\": ..., \"title\": ..., \"items\": [...] }; id — латиницей без пробелов."
+  ],
+  "sections": [
+    {
+      "id": "extinguishers",
+      "title": { "ru": "Огнетушители", "uz": "O't o'chirgichlar", "zh": "灭火器", "en": "Fire extinguishers" },
+      "layout": "poster",
+      "items": [
+        {
+          "id": "op-3",
+          "image": "images/opt/op-3.webp",
+          "thumb": "images/opt/op-3-480.webp",
+          "kicker": { "ru": "Огнетушитель порошковый", "uz": "Kukunli o't o'chirgich", "zh": "干粉灭火器", "en": "Dry powder extinguisher" },
+          "title": { "ru": "ОП-3", "uz": "OP-3", "zh": "OP-3", "en": "OP-3" },
+          "desc": { "ru": "Универсальный: тушит твёрдые материалы, горючие жидкости, газы и электроустановки до 1000 В.", "uz": "Universal: qattiq moddalar, yonuvchi suyuqliklar, gazlar va 1000 V gacha elektr qurilmalarini o'chiradi.", "zh": "通用型：可扑灭固体、易燃液体、气体及1000V以下带电设备火灾。", "en": "Multi-purpose: puts out solids, flammable liquids, gases and electrical equipment up to 1000 V." },
+          "specs": [
+            { "label": { "ru": "Заряд", "uz": "Zaryad", "zh": "药剂量", "en": "Charge" }, "value": { "ru": "3 кг", "uz": "3 kg", "zh": "3 公斤", "en": "3 kg" } },
+            { "label": { "ru": "Классы", "uz": "Sinflar", "zh": "灭火等级", "en": "Classes" }, "value": "ABCE" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Порошок", "uz": "Kukun", "zh": "干粉", "en": "Powder" } }
+          ]
+        },
+        {
+          "id": "op-4",
+          "image": "images/opt/op-4.webp",
+          "thumb": "images/opt/op-4-480.webp",
+          "kicker": { "ru": "Огнетушитель порошковый", "uz": "Kukunli o't o'chirgich", "zh": "干粉灭火器", "en": "Dry powder extinguisher" },
+          "title": { "ru": "ОП-4", "uz": "OP-4", "zh": "OP-4", "en": "OP-4" },
+          "desc": { "ru": "Универсальный: тушит твёрдые материалы, горючие жидкости, газы и электроустановки до 1000 В.", "uz": "Universal: qattiq moddalar, yonuvchi suyuqliklar, gazlar va 1000 V gacha elektr qurilmalarini o'chiradi.", "zh": "通用型：可扑灭固体、易燃液体、气体及1000V以下带电设备火灾。", "en": "Multi-purpose: puts out solids, flammable liquids, gases and electrical equipment up to 1000 V." },
+          "specs": [
+            { "label": { "ru": "Заряд", "uz": "Zaryad", "zh": "药剂量", "en": "Charge" }, "value": { "ru": "4 кг", "uz": "4 kg", "zh": "4 公斤", "en": "4 kg" } },
+            { "label": { "ru": "Классы", "uz": "Sinflar", "zh": "灭火等级", "en": "Classes" }, "value": "ABCE" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Порошок", "uz": "Kukun", "zh": "干粉", "en": "Powder" } }
+          ]
+        },
+        {
+          "id": "op-5",
+          "image": "images/opt/op-5.webp",
+          "thumb": "images/opt/op-5-480.webp",
+          "kicker": { "ru": "Огнетушитель порошковый", "uz": "Kukunli o't o'chirgich", "zh": "干粉灭火器", "en": "Dry powder extinguisher" },
+          "title": { "ru": "ОП-5", "uz": "OP-5", "zh": "OP-5", "en": "OP-5" },
+          "desc": { "ru": "Универсальный: тушит твёрдые материалы, горючие жидкости, газы и электроустановки до 1000 В.", "uz": "Universal: qattiq moddalar, yonuvchi suyuqliklar, gazlar va 1000 V gacha elektr qurilmalarini o'chiradi.", "zh": "通用型：可扑灭固体、易燃液体、气体及1000V以下带电设备火灾。", "en": "Multi-purpose: puts out solids, flammable liquids, gases and electrical equipment up to 1000 V." },
+          "specs": [
+            { "label": { "ru": "Заряд", "uz": "Zaryad", "zh": "药剂量", "en": "Charge" }, "value": { "ru": "5 кг", "uz": "5 kg", "zh": "5 公斤", "en": "5 kg" } },
+            { "label": { "ru": "Классы", "uz": "Sinflar", "zh": "灭火等级", "en": "Classes" }, "value": "ABCE" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Порошок", "uz": "Kukun", "zh": "干粉", "en": "Powder" } }
+          ]
+        },
+        {
+          "id": "op-8",
+          "image": "images/opt/op-8.webp",
+          "thumb": "images/opt/op-8-480.webp",
+          "kicker": { "ru": "Огнетушитель порошковый", "uz": "Kukunli o't o'chirgich", "zh": "干粉灭火器", "en": "Dry powder extinguisher" },
+          "title": { "ru": "ОП-8", "uz": "OP-8", "zh": "OP-8", "en": "OP-8" },
+          "desc": { "ru": "Универсальный: тушит твёрдые материалы, горючие жидкости, газы и электроустановки до 1000 В.", "uz": "Universal: qattiq moddalar, yonuvchi suyuqliklar, gazlar va 1000 V gacha elektr qurilmalarini o'chiradi.", "zh": "通用型：可扑灭固体、易燃液体、气体及1000V以下带电设备火灾。", "en": "Multi-purpose: puts out solids, flammable liquids, gases and electrical equipment up to 1000 V." },
+          "specs": [
+            { "label": { "ru": "Заряд", "uz": "Zaryad", "zh": "药剂量", "en": "Charge" }, "value": { "ru": "8 кг", "uz": "8 kg", "zh": "8 公斤", "en": "8 kg" } },
+            { "label": { "ru": "Классы", "uz": "Sinflar", "zh": "灭火等级", "en": "Classes" }, "value": "ABCE" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Порошок", "uz": "Kukun", "zh": "干粉", "en": "Powder" } }
+          ]
+        },
+        {
+          "id": "op-10",
+          "image": "images/opt/op-10.webp",
+          "thumb": "images/opt/op-10-480.webp",
+          "kicker": { "ru": "Огнетушитель порошковый", "uz": "Kukunli o't o'chirgich", "zh": "干粉灭火器", "en": "Dry powder extinguisher" },
+          "title": { "ru": "ОП-10", "uz": "OP-10", "zh": "OP-10", "en": "OP-10" },
+          "desc": { "ru": "Универсальный: тушит твёрдые материалы, горючие жидкости, газы и электроустановки до 1000 В.", "uz": "Universal: qattiq moddalar, yonuvchi suyuqliklar, gazlar va 1000 V gacha elektr qurilmalarini o'chiradi.", "zh": "通用型：可扑灭固体、易燃液体、气体及1000V以下带电设备火灾。", "en": "Multi-purpose: puts out solids, flammable liquids, gases and electrical equipment up to 1000 V." },
+          "specs": [
+            { "label": { "ru": "Заряд", "uz": "Zaryad", "zh": "药剂量", "en": "Charge" }, "value": { "ru": "10 кг", "uz": "10 kg", "zh": "10 公斤", "en": "10 kg" } },
+            { "label": { "ru": "Классы", "uz": "Sinflar", "zh": "灭火等级", "en": "Classes" }, "value": "ABCE" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Порошок", "uz": "Kukun", "zh": "干粉", "en": "Powder" } }
+          ]
+        },
+        {
+          "id": "op-25",
+          "image": "images/opt/op-25.webp",
+          "thumb": "images/opt/op-25-480.webp",
+          "kicker": { "ru": "Огнетушитель порошковый передвижной", "uz": "G'ildirakli kukunli o't o'chirgich", "zh": "推车式干粉灭火器", "en": "Wheeled dry powder extinguisher" },
+          "title": { "ru": "ОП-25 и ОП-50", "uz": "OP-25 va OP-50", "zh": "OP-25 和 OP-50", "en": "OP-25 and OP-50" },
+          "desc": { "ru": "На колёсах — для складов, АЗС, парковок и производств.", "uz": "G'ildirakli — omborlar, yoqilg'i shoxobchalari, avtoturargohlar va ishlab chiqarish uchun.", "zh": "带轮推车式，适用于仓库、加油站、停车场和工厂。", "en": "On wheels — for warehouses, fuel stations, car parks and factories." },
+          "specs": [
+            { "label": { "ru": "Заряд", "uz": "Zaryad", "zh": "药剂量", "en": "Charge" }, "value": { "ru": "25 / 50 кг", "uz": "25 / 50 kg", "zh": "25 / 50 公斤", "en": "25 / 50 kg" } },
+            { "label": { "ru": "Классы", "uz": "Sinflar", "zh": "灭火等级", "en": "Classes" }, "value": "ABCE" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "На тележке", "uz": "G'ildirakli", "zh": "推车式", "en": "Wheeled" } }
+          ]
+        },
+        {
+          "id": "ou-2",
+          "image": "images/opt/ou-2.webp",
+          "thumb": "images/opt/ou-2-480.webp",
+          "kicker": { "ru": "Огнетушитель углекислотный", "uz": "Karbonat angidridli o't o'chirgich", "zh": "二氧化碳灭火器", "en": "CO₂ extinguisher" },
+          "title": { "ru": "ОУ-2", "uz": "OU-2", "zh": "OU-2", "en": "OU-2" },
+          "desc": { "ru": "Тушит электрооборудование под напряжением до 10 кВ и не оставляет следов — для офисов и серверных.", "uz": "10 kV gacha kuchlanishdagi elektr uskunalarini o'chiradi va iz qoldirmaydi — ofis va server xonalari uchun.", "zh": "可扑灭10kV以下带电设备火灾，不留残迹，适用于办公室和机房。", "en": "Puts out live electrical equipment up to 10 kV and leaves no residue — ideal for offices and server rooms." },
+          "specs": [
+            { "label": { "ru": "Заряд", "uz": "Zaryad", "zh": "药剂量", "en": "Charge" }, "value": { "ru": "2 кг", "uz": "2 kg", "zh": "2 公斤", "en": "2 kg" } },
+            { "label": { "ru": "Классы", "uz": "Sinflar", "zh": "灭火等级", "en": "Classes" }, "value": "BCE" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": "CO₂" }
+          ]
+        },
+        {
+          "id": "ou-3",
+          "image": "images/opt/ou-3.webp",
+          "thumb": "images/opt/ou-3-480.webp",
+          "kicker": { "ru": "Огнетушитель углекислотный", "uz": "Karbonat angidridli o't o'chirgich", "zh": "二氧化碳灭火器", "en": "CO₂ extinguisher" },
+          "title": { "ru": "ОУ-3", "uz": "OU-3", "zh": "OU-3", "en": "OU-3" },
+          "desc": { "ru": "Тушит электрооборудование под напряжением до 10 кВ и не оставляет следов — для офисов и серверных.", "uz": "10 kV gacha kuchlanishdagi elektr uskunalarini o'chiradi va iz qoldirmaydi — ofis va server xonalari uchun.", "zh": "可扑灭10kV以下带电设备火灾，不留残迹，适用于办公室和机房。", "en": "Puts out live electrical equipment up to 10 kV and leaves no residue — ideal for offices and server rooms." },
+          "specs": [
+            { "label": { "ru": "Заряд", "uz": "Zaryad", "zh": "药剂量", "en": "Charge" }, "value": { "ru": "3 кг", "uz": "3 kg", "zh": "3 公斤", "en": "3 kg" } },
+            { "label": { "ru": "Классы", "uz": "Sinflar", "zh": "灭火等级", "en": "Classes" }, "value": "BCE" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": "CO₂" }
+          ]
+        },
+        {
+          "id": "ou-5",
+          "image": "images/opt/ou-5.webp",
+          "thumb": "images/opt/ou-5-480.webp",
+          "kicker": { "ru": "Огнетушитель углекислотный", "uz": "Karbonat angidridli o't o'chirgich", "zh": "二氧化碳灭火器", "en": "CO₂ extinguisher" },
+          "title": { "ru": "ОУ-5", "uz": "OU-5", "zh": "OU-5", "en": "OU-5" },
+          "desc": { "ru": "Тушит электрооборудование под напряжением до 10 кВ и не оставляет следов — для офисов и серверных.", "uz": "10 kV gacha kuchlanishdagi elektr uskunalarini o'chiradi va iz qoldirmaydi — ofis va server xonalari uchun.", "zh": "可扑灭10kV以下带电设备火灾，不留残迹，适用于办公室和机房。", "en": "Puts out live electrical equipment up to 10 kV and leaves no residue — ideal for offices and server rooms." },
+          "specs": [
+            { "label": { "ru": "Заряд", "uz": "Zaryad", "zh": "药剂量", "en": "Charge" }, "value": { "ru": "5 кг", "uz": "5 kg", "zh": "5 公斤", "en": "5 kg" } },
+            { "label": { "ru": "Классы", "uz": "Sinflar", "zh": "灭火等级", "en": "Classes" }, "value": "BCE" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": "CO₂" }
+          ]
+        },
+        {
+          "id": "ou-10",
+          "image": "images/opt/ou-10.webp",
+          "thumb": "images/opt/ou-10-480.webp",
+          "kicker": { "ru": "Огнетушитель углекислотный", "uz": "Karbonat angidridli o't o'chirgich", "zh": "二氧化碳灭火器", "en": "CO₂ extinguisher" },
+          "title": { "ru": "ОУ-10", "uz": "OU-10", "zh": "OU-10", "en": "OU-10" },
+          "desc": { "ru": "Тушит электрооборудование под напряжением до 10 кВ и не оставляет следов — для офисов и серверных.", "uz": "10 kV gacha kuchlanishdagi elektr uskunalarini o'chiradi va iz qoldirmaydi — ofis va server xonalari uchun.", "zh": "可扑灭10kV以下带电设备火灾，不留残迹，适用于办公室和机房。", "en": "Puts out live electrical equipment up to 10 kV and leaves no residue — ideal for offices and server rooms." },
+          "specs": [
+            { "label": { "ru": "Заряд", "uz": "Zaryad", "zh": "药剂量", "en": "Charge" }, "value": { "ru": "10 кг", "uz": "10 kg", "zh": "10 公斤", "en": "10 kg" } },
+            { "label": { "ru": "Классы", "uz": "Sinflar", "zh": "灭火等级", "en": "Classes" }, "value": "BCE" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": "CO₂" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoses",
+      "title": { "ru": "Пожарные рукава", "uz": "Yong'in shlanglari", "zh": "消防水带", "en": "Fire hoses" },
+      "layout": "poster",
+      "items": [
+        {
+          "id": "hose-1",
+          "image": "images/opt/hose-1.webp",
+          "thumb": "images/opt/hose-1-480.webp",
+          "kicker": { "ru": "Ø 50 мм", "uz": "Ø 50 mm", "zh": "Ø 50 毫米", "en": "Ø 50 mm" },
+          "title": { "ru": "Пожарный рукав", "uz": "Yong'in shlangi", "zh": "消防水带", "en": "Fire hose" },
+          "desc": { "ru": "Напорный рукав для внутреннего пожарного водопровода и пожарных шкафов.", "uz": "Ichki yong'in suv quvuri va yong'in shkaflari uchun bosimli shlang.", "zh": "用于室内消防供水系统和消火栓箱的有衬里水带。", "en": "Pressure hose for indoor fire water supply and hose cabinets." },
+          "specs": [
+            { "label": { "ru": "Диаметр", "uz": "Diametr", "zh": "直径", "en": "Diameter" }, "value": { "ru": "50 мм", "uz": "50 mm", "zh": "50 毫米", "en": "50 mm" } },
+            { "label": { "ru": "Давление", "uz": "Bosim", "zh": "压力", "en": "Pressure" }, "value": { "ru": "1,0 МПа", "uz": "1,0 MPa", "zh": "1.0 MPa", "en": "1.0 MPa" } },
+            { "label": { "ru": "Длина", "uz": "Uzunlik", "zh": "长度", "en": "Length" }, "value": { "ru": "20 м", "uz": "20 m", "zh": "20 米", "en": "20 m" } }
+          ],
+          "note": { "ru": "ГР-50, РС-50 (с навязкой)", "uz": "GR-50, RS-50 (ulagichlari bilan)", "zh": "GR-50、RS-50（带接口）", "en": "GR-50 coupling + RS-50 nozzle (fitted)" }
+        },
+        {
+          "id": "hose-2",
+          "image": "images/opt/hose-2.webp",
+          "thumb": "images/opt/hose-2-480.webp",
+          "kicker": { "ru": "Ø 50 мм", "uz": "Ø 50 mm", "zh": "Ø 50 毫米", "en": "Ø 50 mm" },
+          "title": { "ru": "Пожарный рукав", "uz": "Yong'in shlangi", "zh": "消防水带", "en": "Fire hose" },
+          "desc": { "ru": "Напорный рукав для внутреннего пожарного водопровода и пожарных шкафов.", "uz": "Ichki yong'in suv quvuri va yong'in shkaflari uchun bosimli shlang.", "zh": "用于室内消防供水系统和消火栓箱的有衬里水带。", "en": "Pressure hose for indoor fire water supply and hose cabinets." },
+          "specs": [
+            { "label": { "ru": "Диаметр", "uz": "Diametr", "zh": "直径", "en": "Diameter" }, "value": { "ru": "50 мм", "uz": "50 mm", "zh": "50 毫米", "en": "50 mm" } },
+            { "label": { "ru": "Давление", "uz": "Bosim", "zh": "压力", "en": "Pressure" }, "value": { "ru": "1,6 МПа", "uz": "1,6 MPa", "zh": "1.6 MPa", "en": "1.6 MPa" } },
+            { "label": { "ru": "Длина", "uz": "Uzunlik", "zh": "长度", "en": "Length" }, "value": { "ru": "20 м", "uz": "20 m", "zh": "20 米", "en": "20 m" } }
+          ],
+          "note": { "ru": "ГР-50, РС-50 (с навязкой)", "uz": "GR-50, RS-50 (ulagichlari bilan)", "zh": "GR-50、RS-50（带接口）", "en": "GR-50 coupling + RS-50 nozzle (fitted)" }
+        },
+        {
+          "id": "hoses-1",
+          "image": "images/opt/hoses-1.webp",
+          "thumb": "images/opt/hoses-1-480.webp",
+          "kicker": { "ru": "Ø 65 мм", "uz": "Ø 65 mm", "zh": "Ø 65 毫米", "en": "Ø 65 mm" },
+          "title": { "ru": "Пожарный рукав", "uz": "Yong'in shlangi", "zh": "消防水带", "en": "Fire hose" },
+          "desc": { "ru": "Напорный рукав для внутреннего пожарного водопровода и пожарных шкафов.", "uz": "Ichki yong'in suv quvuri va yong'in shkaflari uchun bosimli shlang.", "zh": "用于室内消防供水系统和消火栓箱的有衬里水带。", "en": "Pressure hose for indoor fire water supply and hose cabinets." },
+          "specs": [
+            { "label": { "ru": "Диаметр", "uz": "Diametr", "zh": "直径", "en": "Diameter" }, "value": { "ru": "65 мм", "uz": "65 mm", "zh": "65 毫米", "en": "65 mm" } },
+            { "label": { "ru": "Давление", "uz": "Bosim", "zh": "压力", "en": "Pressure" }, "value": { "ru": "1,0 МПа", "uz": "1,0 MPa", "zh": "1.0 MPa", "en": "1.0 MPa" } },
+            { "label": { "ru": "Длина", "uz": "Uzunlik", "zh": "长度", "en": "Length" }, "value": { "ru": "20 м", "uz": "20 m", "zh": "20 米", "en": "20 m" } }
+          ],
+          "note": { "ru": "ГР-65, РС-65 (с навязкой)", "uz": "GR-65, RS-65 (ulagichlari bilan)", "zh": "GR-65、RS-65（带接口）", "en": "GR-65 coupling + RS-65 nozzle (fitted)" }
+        },
+        {
+          "id": "hose-4",
+          "image": "images/opt/hose-4.webp",
+          "thumb": "images/opt/hose-4-480.webp",
+          "kicker": { "ru": "Ø 65 мм", "uz": "Ø 65 mm", "zh": "Ø 65 毫米", "en": "Ø 65 mm" },
+          "title": { "ru": "Пожарный рукав", "uz": "Yong'in shlangi", "zh": "消防水带", "en": "Fire hose" },
+          "desc": { "ru": "Напорный рукав для внутреннего пожарного водопровода и пожарных шкафов.", "uz": "Ichki yong'in suv quvuri va yong'in shkaflari uchun bosimli shlang.", "zh": "用于室内消防供水系统和消火栓箱的有衬里水带。", "en": "Pressure hose for indoor fire water supply and hose cabinets." },
+          "specs": [
+            { "label": { "ru": "Диаметр", "uz": "Diametr", "zh": "直径", "en": "Diameter" }, "value": { "ru": "65 мм", "uz": "65 mm", "zh": "65 毫米", "en": "65 mm" } },
+            { "label": { "ru": "Давление", "uz": "Bosim", "zh": "压力", "en": "Pressure" }, "value": { "ru": "1,6 МПа", "uz": "1,6 MPa", "zh": "1.6 MPa", "en": "1.6 MPa" } },
+            { "label": { "ru": "Длина", "uz": "Uzunlik", "zh": "长度", "en": "Length" }, "value": { "ru": "20 м", "uz": "20 m", "zh": "20 米", "en": "20 m" } }
+          ],
+          "note": { "ru": "ГР-65, РС-65 (с навязкой)", "uz": "GR-65, RS-65 (ulagichlari bilan)", "zh": "GR-65、RS-65（带接口）", "en": "GR-65 coupling + RS-65 nozzle (fitted)" }
+        },
+        {
+          "id": "hose-5",
+          "image": "images/opt/hose-5.webp",
+          "thumb": "images/opt/hose-5-480.webp",
+          "kicker": { "ru": "Ø 80 мм", "uz": "Ø 80 mm", "zh": "Ø 80 毫米", "en": "Ø 80 mm" },
+          "title": { "ru": "Пожарный рукав", "uz": "Yong'in shlangi", "zh": "消防水带", "en": "Fire hose" },
+          "desc": { "ru": "Напорный рукав для внутреннего пожарного водопровода и пожарных шкафов.", "uz": "Ichki yong'in suv quvuri va yong'in shkaflari uchun bosimli shlang.", "zh": "用于室内消防供水系统和消火栓箱的有衬里水带。", "en": "Pressure hose for indoor fire water supply and hose cabinets." },
+          "specs": [
+            { "label": { "ru": "Диаметр", "uz": "Diametr", "zh": "直径", "en": "Diameter" }, "value": { "ru": "80 мм", "uz": "80 mm", "zh": "80 毫米", "en": "80 mm" } },
+            { "label": { "ru": "Давление", "uz": "Bosim", "zh": "压力", "en": "Pressure" }, "value": { "ru": "1,6 МПа", "uz": "1,6 MPa", "zh": "1.6 MPa", "en": "1.6 MPa" } },
+            { "label": { "ru": "Длина", "uz": "Uzunlik", "zh": "长度", "en": "Length" }, "value": { "ru": "20 м", "uz": "20 m", "zh": "20 米", "en": "20 m" } }
+          ],
+          "note": { "ru": "ГР-80 (без навязки)", "uz": "GR-80 (ulagichsiz)", "zh": "GR-80（不带接口）", "en": "GR-80 coupling (not fitted)" }
+        },
+        {
+          "id": "hoses-2",
+          "image": "images/opt/hoses-2.webp",
+          "thumb": "images/opt/hoses-2-480.webp",
+          "kicker": { "ru": "С головками и стволами", "uz": "Ulagich va stvollar bilan", "zh": "配接口和水枪", "en": "With couplings and nozzles" },
+          "title": { "ru": "Рукава в ассортименте", "uz": "Shlanglar assortimentda", "zh": "各种规格水带", "en": "Hoses in stock" },
+          "desc": { "ru": "Рукава с головками ГР и стволами РС — подберём под ваш шкаф и кран.", "uz": "GR ulagichli va RS stvolli shlanglar — shkaf va kraningizga mos tanlab beramiz.", "zh": "配GR接口和RS水枪，可根据您的消防箱和阀门选配。", "en": "Hoses with GR couplings and RS nozzles — we'll match them to your cabinet and valve." },
+          "specs": [
+            { "label": { "ru": "Диаметр", "uz": "Diametr", "zh": "直径", "en": "Diameter" }, "value": { "ru": "50–80 мм", "uz": "50–80 mm", "zh": "50–80 毫米", "en": "50–80 mm" } },
+            { "label": { "ru": "Давление", "uz": "Bosim", "zh": "压力", "en": "Pressure" }, "value": { "ru": "до 1,6 МПа", "uz": "1,6 MPa gacha", "zh": "≤1.6 MPa", "en": "up to 1.6 MPa" } },
+            { "label": { "ru": "Длина", "uz": "Uzunlik", "zh": "长度", "en": "Length" }, "value": { "ru": "20 м", "uz": "20 m", "zh": "20 米", "en": "20 m" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fittings",
+      "title": { "ru": "Пожарные краны, гидранты и фитинги", "uz": "Yong'in kranlari, gidrantlar va fitinglar", "zh": "消防阀门、消火栓和接头", "en": "Fire valves, hydrants and fittings" },
+      "layout": "photo",
+      "items": [
+        {
+          "id": "valve-iron",
+          "image": "images/opt/valve-iron.webp",
+          "thumb": "images/opt/valve-iron-480.webp",
+          "kicker": { "ru": "Вентиль угловой", "uz": "Burchakli ventil", "zh": "角阀", "en": "Angle valve" },
+          "title": { "ru": "Пожарный кран (чугун)", "uz": "Yong'in krani (cho'yan)", "zh": "消防阀门（铸铁）", "en": "Fire valve (cast iron)" },
+          "desc": { "ru": "Для внутреннего пожарного водопровода. Прочный корпус, надёжное уплотнение.", "uz": "Ichki yong'in suv quvuri uchun. Mustahkam korpus, ishonchli zichlagich.", "zh": "用于室内消防供水，阀体坚固，密封可靠。", "en": "For indoor fire water supply. Sturdy body and a reliable seal." },
+          "specs": [
+            { "label": { "ru": "Модели", "uz": "Modellar", "zh": "型号", "en": "Models" }, "value": { "ru": "ДУ-50 / ДУ-65", "uz": "DU-50 / DU-65", "zh": "DN50 / DN65", "en": "DN-50 / DN-65" } },
+            { "label": { "ru": "Материал", "uz": "Material", "zh": "材质", "en": "Material" }, "value": { "ru": "Чугун", "uz": "Cho'yan", "zh": "铸铁", "en": "Cast iron" } }
+          ]
+        },
+        {
+          "id": "valve-brass",
+          "image": "images/opt/valve-brass.webp",
+          "thumb": "images/opt/valve-brass-480.webp",
+          "kicker": { "ru": "Вентиль угловой", "uz": "Burchakli ventil", "zh": "角阀", "en": "Angle valve" },
+          "title": { "ru": "Пожарный кран (латунь)", "uz": "Yong'in krani (latun)", "zh": "消防阀门（黄铜）", "en": "Fire valve (brass)" },
+          "desc": { "ru": "Не ржавеет и легко открывается даже спустя годы. Подходит для влажных помещений.", "uz": "Zanglamaydi va yillar o'tib ham oson ochiladi. Nam xonalar uchun mos.", "zh": "不生锈，多年后依然开启顺畅，适合潮湿环境。", "en": "Won't rust and opens easily even after years. Suitable for damp rooms." },
+          "specs": [
+            { "label": { "ru": "Модели", "uz": "Modellar", "zh": "型号", "en": "Models" }, "value": { "ru": "ДУ-50 / ДУ-65", "uz": "DU-50 / DU-65", "zh": "DN50 / DN65", "en": "DN-50 / DN-65" } },
+            { "label": { "ru": "Материал", "uz": "Material", "zh": "材质", "en": "Material" }, "value": { "ru": "Латунь", "uz": "Latun", "zh": "黄铜", "en": "Brass" } }
+          ]
+        },
+        {
+          "id": "fittings",
+          "image": "images/opt/fittings.webp",
+          "thumb": "images/opt/fittings-480.webp",
+          "kicker": { "ru": "Соединительная арматура", "uz": "Ulash armaturasi", "zh": "连接件", "en": "Connectors" },
+          "title": { "ru": "Фитинги пожарные", "uz": "Yong'in fitinglari", "zh": "消防接头", "en": "Fire fittings" },
+          "desc": { "ru": "Гайки, полугайки, муфты, заглушки, переходники и стволы.", "uz": "Gaykalar, yarim gaykalar, muftalar, tiqinlar, o'tkazgichlar va stvollar.", "zh": "螺母、半接口、接头、闷盖、转换接头和水枪。", "en": "Couplings, half-couplings, sleeves, caps, adapters and nozzles." },
+          "specs": [
+            { "label": { "ru": "Материал", "uz": "Material", "zh": "材质", "en": "Material" }, "value": { "ru": "Алюминий", "uz": "Alyuminiy", "zh": "铝", "en": "Aluminium" } },
+            { "label": { "ru": "Диаметр", "uz": "Diametr", "zh": "直径", "en": "Diameter" }, "value": { "ru": "50 / 65 / 80 мм", "uz": "50 / 65 / 80 mm", "zh": "50 / 65 / 80 毫米", "en": "50 / 65 / 80 mm" } }
+          ]
+        },
+        {
+          "id": "hydrants",
+          "image": "images/opt/hydrants.webp",
+          "thumb": "images/opt/hydrants-480.webp",
+          "kicker": { "ru": "Наружный водопровод", "uz": "Tashqi suv quvuri", "zh": "室外消防供水", "en": "Outdoor water mains" },
+          "title": { "ru": "Гидранты, колонки и подставки", "uz": "Gidrantlar, kolonkalar va tagliklar", "zh": "消火栓、消防立柱和底座", "en": "Hydrants, standpipes and bases" },
+          "desc": { "ru": "Пожарные гидранты, колонки и фасонные подставки для наружных сетей.", "uz": "Tashqi tarmoqlar uchun yong'in gidrantlari, kolonkalar va shakldor tagliklar.", "zh": "用于室外管网的消火栓、消防立柱和异形底座。", "en": "Fire hydrants, standpipes and shaped bases for outdoor water networks." },
+          "specs": [
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Наружные", "uz": "Tashqi", "zh": "室外", "en": "Outdoor" } },
+            { "label": { "ru": "Материал", "uz": "Material", "zh": "材质", "en": "Material" }, "value": { "ru": "Чугун / сталь", "uz": "Cho'yan / po'lat", "zh": "铸铁 / 钢", "en": "Cast iron / steel" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cabinets",
+      "title": { "ru": "Пожарные щиты и шкафы", "uz": "Yong'in shitlari va shkaflari", "zh": "消防箱和消防柜", "en": "Fire boards and cabinets" },
+      "layout": "photo",
+      "items": [
+        {
+          "id": "y-1",
+          "image": "images/opt/y-1.webp",
+          "thumb": "images/opt/y-1-480.webp",
+          "kicker": { "ru": "С инвентарём", "uz": "Jihozlar bilan", "zh": "含器材", "en": "With tools" },
+          "title": { "ru": "Щит-пост уличный", "uz": "Ko'cha uchun shit-post", "zh": "室外消防器材站", "en": "Outdoor fire station" },
+          "desc": { "ru": "В комплекте лом, багор, лопата и 2 ведра. Внизу — ящик для песка.", "uz": "To'plamda lom, ilmoq, belkurak va 2 chelak. Pastida — qum qutisi.", "zh": "配撬棍、消防钩、铁锹和2个水桶，下方带沙箱。", "en": "Comes with a crowbar, hook, shovel and 2 buckets. Sand box at the bottom." },
+          "specs": [
+            { "label": { "ru": "Размер, мм", "uz": "O'lcham, mm", "zh": "尺寸（毫米）", "en": "Size, mm" }, "value": "1350×1440" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Уличный", "uz": "Ko'cha", "zh": "室外", "en": "Outdoor" } }
+          ]
+        },
+        {
+          "id": "y-2",
+          "image": "images/opt/y-2.webp",
+          "thumb": "images/opt/y-2-480.webp",
+          "kicker": { "ru": "Открытого типа", "uz": "Ochiq turdagi", "zh": "开放式", "en": "Open type" },
+          "title": { "ru": "Щит с ящиком для песка", "uz": "Qum qutili yong'in shiti", "zh": "带沙箱的消防器材架", "en": "Fire board with sand box" },
+          "desc": { "ru": "Сетчатые дверцы для инвентаря и вместительный отсек для песка.", "uz": "Jihozlar uchun to'rli eshikchalar va keng qum bo'limi.", "zh": "网格门放置器材，并设有大容量沙箱。", "en": "Mesh doors for the tools and a roomy sand compartment." },
+          "specs": [
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Уличный", "uz": "Ko'cha", "zh": "室外", "en": "Outdoor" } },
+            { "label": { "ru": "Цвет", "uz": "Rang", "zh": "颜色", "en": "Colour" }, "value": { "ru": "Красный", "uz": "Qizil", "zh": "红色", "en": "Red" } }
+          ]
+        },
+        {
+          "id": "y-3",
+          "image": "images/opt/y-3.webp",
+          "thumb": "images/opt/y-3-480.webp",
+          "kicker": { "ru": "Для крана и огнетушителя", "uz": "Kran va o't o'chirgich uchun", "zh": "放置阀门和灭火器", "en": "For valve and extinguisher" },
+          "title": { "ru": "Шкаф ПШ-5 внутренний", "uz": "PSh-5 ichki shkafi", "zh": "PSh-5 嵌入式消防箱", "en": "PSh-5 cabinet, recessed" },
+          "desc": { "ru": "Встраиваемый шкаф для пожарного крана, рукава и огнетушителя.", "uz": "Yong'in krani, shlang va o't o'chirgich uchun devorga o'rnatiladigan shkaf.", "zh": "嵌墙式，可放置消防阀门、水带和灭火器。", "en": "Recessed cabinet for a fire valve, hose and extinguisher." },
+          "specs": [
+            { "label": { "ru": "Размер, мм", "uz": "O'lcham, mm", "zh": "尺寸（毫米）", "en": "Size, mm" }, "value": "750×500×230" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Встроенный", "uz": "O'rnatma", "zh": "嵌入式", "en": "Recessed" } }
+          ]
+        },
+        {
+          "id": "y-4",
+          "image": "images/opt/y-4.webp",
+          "thumb": "images/opt/y-4-480.webp",
+          "kicker": { "ru": "Для крана и огнетушителя", "uz": "Kran va o't o'chirgich uchun", "zh": "放置阀门和灭火器", "en": "For valve and extinguisher" },
+          "title": { "ru": "Шкаф ПШ-5 наружный", "uz": "PSh-5 tashqi shkafi", "zh": "PSh-5 明装消防箱", "en": "PSh-5 cabinet, wall-mounted" },
+          "desc": { "ru": "Навесной шкаф для пожарного крана, рукава и огнетушителя.", "uz": "Yong'in krani, shlang va o't o'chirgich uchun osma shkaf.", "zh": "明装挂墙式，可放置消防阀门、水带和灭火器。", "en": "Wall-mounted cabinet for a fire valve, hose and extinguisher." },
+          "specs": [
+            { "label": { "ru": "Размер, мм", "uz": "O'lcham, mm", "zh": "尺寸（毫米）", "en": "Size, mm" }, "value": "750×500×230" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Навесной", "uz": "Osma", "zh": "明装", "en": "Wall-mounted" } }
+          ]
+        },
+        {
+          "id": "y-5",
+          "image": "images/opt/y-5.webp",
+          "thumb": "images/opt/y-5-480.webp",
+          "kicker": { "ru": "Компактный", "uz": "Ixcham", "zh": "紧凑型", "en": "Compact" },
+          "title": { "ru": "Шкаф ПШ-1 наружный", "uz": "PSh-1 tashqi shkafi", "zh": "PSh-1 明装消防箱", "en": "PSh-1 cabinet, wall-mounted" },
+          "desc": { "ru": "Компактный навесной шкаф со смотровым окном.", "uz": "Ko'rish oynali ixcham osma shkaf.", "zh": "带观察窗的紧凑型明装消防箱。", "en": "Compact wall-mounted cabinet with a viewing window." },
+          "specs": [
+            { "label": { "ru": "Размер, мм", "uz": "O'lcham, mm", "zh": "尺寸（毫米）", "en": "Size, mm" }, "value": "450×400×180" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Навесной", "uz": "Osma", "zh": "明装", "en": "Wall-mounted" } }
+          ]
+        },
+        {
+          "id": "y-6",
+          "image": "images/opt/y-6.webp",
+          "thumb": "images/opt/y-6-480.webp",
+          "kicker": { "ru": "Кран + огнетушители", "uz": "Kran + o't o'chirgichlar", "zh": "阀门 + 灭火器", "en": "Valve + extinguishers" },
+          "title": { "ru": "Шкафы двухсекционные", "uz": "Ikki bo'limli shkaflar", "zh": "双格消防箱", "en": "Two-section cabinets" },
+          "desc": { "ru": "Сверху — кран и рукав, снизу — огнетушители. Красные и белые.", "uz": "Tepada — kran va shlang, pastda — o't o'chirgichlar. Qizil va oq rangda.", "zh": "上层放阀门和水带，下层放灭火器。红白两色可选。", "en": "Valve and hose on top, extinguishers below. Red and white." },
+          "specs": [
+            { "label": { "ru": "Секции", "uz": "Bo'limlar", "zh": "格数", "en": "Sections" }, "value": "2" },
+            { "label": { "ru": "Цвет", "uz": "Rang", "zh": "颜色", "en": "Colour" }, "value": { "ru": "Красный / белый", "uz": "Qizil / oq", "zh": "红 / 白", "en": "Red / white" } }
+          ]
+        },
+        {
+          "id": "y-7",
+          "image": "images/opt/y-7.webp",
+          "thumb": "images/opt/y-7-480.webp",
+          "kicker": { "ru": "С окнами", "uz": "Oynali", "zh": "带观察窗", "en": "With windows" },
+          "title": { "ru": "Шкафы вертикальные", "uz": "Vertikal shkaflar", "zh": "立式消防箱", "en": "Vertical cabinets" },
+          "desc": { "ru": "Встраиваемые и навесные модели с окнами для рукава и огнетушителей.", "uz": "Shlang va o't o'chirgichlar uchun oynali o'rnatma va osma modellar.", "zh": "嵌入式和明装款，带水带及灭火器观察窗。", "en": "Recessed and wall-mounted models with windows for the hose and extinguishers." },
+          "specs": [
+            { "label": { "ru": "Секции", "uz": "Bo'limlar", "zh": "格数", "en": "Sections" }, "value": "2" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Встроенный / навесной", "uz": "O'rnatma / osma", "zh": "嵌入 / 明装", "en": "Recessed / wall-mounted" } }
+          ]
+        },
+        {
+          "id": "y-8",
+          "image": "images/opt/y-8.webp",
+          "thumb": "images/opt/y-8-480.webp",
+          "kicker": { "ru": "С инвентарём", "uz": "Jihozlar bilan", "zh": "含器材", "en": "With tools" },
+          "title": { "ru": "Щит закрытого типа", "uz": "Yopiq turdagi shit", "zh": "封闭式消防器材柜", "en": "Closed fire board" },
+          "desc": { "ru": "Сетчатые дверцы, ящик для песка и полный комплект инвентаря.", "uz": "To'rli eshikchalar, qum qutisi va to'liq jihozlar to'plami.", "zh": "网格门、沙箱及全套消防器材。", "en": "Mesh doors, a sand box and a full set of tools." },
+          "specs": [
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Закрытый", "uz": "Yopiq", "zh": "封闭式", "en": "Closed" } },
+            { "label": { "ru": "В комплекте", "uz": "To'plamda", "zh": "套装", "en": "Included" }, "value": { "ru": "Инвентарь", "uz": "Jihozlar", "zh": "器材", "en": "Tools" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto",
+      "title": { "ru": "Системы автоматического пожаротушения", "uz": "Avtomatik yong'in o'chirish tizimlari", "zh": "自动灭火系统", "en": "Automatic fire suppression" },
+      "layout": "photo",
+      "items": [
+        {
+          "id": "c-1",
+          "image": "images/opt/c-1.webp",
+          "thumb": "images/opt/c-1-480.webp",
+          "kicker": { "ru": "Водяное пожаротушение", "uz": "Suvli yong'in o'chirish", "zh": "水喷淋灭火", "en": "Water-based suppression" },
+          "title": { "ru": "Оборудование «Спец-автоматика»", "uz": "«Spets-avtomatika» uskunalari", "zh": "«Spets-avtomatika»设备", "en": "Spets-Avtomatika equipment" },
+          "desc": { "ru": "Спринклеры, узлы управления и сигнализаторы для систем водяного пожаротушения.", "uz": "Suvli yong'in o'chirish tizimlari uchun sprinklerlar, boshqaruv uzellari va signalizatorlar.", "zh": "用于水喷淋灭火系统的喷头、报警阀组和信号器。", "en": "Sprinklers, control valves and flow alarms for water-based fire suppression." },
+          "specs": [
+            { "label": { "ru": "Страна", "uz": "Mamlakat", "zh": "产地", "en": "Country" }, "value": { "ru": "Россия", "uz": "Rossiya", "zh": "俄罗斯", "en": "Russia" } },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Водяное", "uz": "Suvli", "zh": "水系统", "en": "Water" } }
+          ]
+        },
+        {
+          "id": "c-2",
+          "image": "images/opt/c-2.webp",
+          "thumb": "images/opt/c-2-480.webp",
+          "kicker": { "ru": "Автоматический", "uz": "Avtomatik", "zh": "自动", "en": "Automatic" },
+          "title": { "ru": "Спринклерный ороситель", "uz": "Sprinkler purkagich", "zh": "喷淋头", "en": "Sprinkler head" },
+          "desc": { "ru": "Срабатывает сам при нагреве колбы и подаёт воду точно в очаг.", "uz": "Kolba qizishi bilan o'zi ishga tushadi va suvni aynan o'choqqa yetkazadi.", "zh": "玻璃球受热破裂后自动启动，精准向火源喷水。", "en": "Activates by itself when the bulb heats up and sprays water right onto the fire." },
+          "specs": [
+            { "label": { "ru": "Колба", "uz": "Kolba", "zh": "玻璃球", "en": "Bulb" }, "value": "68 °C" },
+            { "label": { "ru": "Пуск", "uz": "Ishga tushish", "zh": "启动", "en": "Activation" }, "value": { "ru": "Автоматический", "uz": "Avtomatik", "zh": "自动", "en": "Automatic" } }
+          ]
+        },
+        {
+          "id": "c-3",
+          "image": "images/opt/c-3.webp",
+          "thumb": "images/opt/c-3-480.webp",
+          "kicker": { "ru": "Латунный корпус", "uz": "Latun korpus", "zh": "黄铜本体", "en": "Brass body" },
+          "title": { "ru": "Ороситель с термоколбой", "uz": "Termokolbali purkagich", "zh": "玻璃球喷头", "en": "Glass-bulb sprinkler" },
+          "desc": { "ru": "Розетка равномерно распределяет воду по защищаемой площади.", "uz": "Rozetka suvni himoyalanadigan maydonga bir tekis taqsimlaydi.", "zh": "溅水盘将水均匀分布到保护区域。", "en": "The deflector spreads water evenly across the protected area." },
+          "specs": [
+            { "label": { "ru": "Колба", "uz": "Kolba", "zh": "玻璃球", "en": "Bulb" }, "value": "68 °C" },
+            { "label": { "ru": "Материал", "uz": "Material", "zh": "材质", "en": "Material" }, "value": { "ru": "Латунь", "uz": "Latun", "zh": "黄铜", "en": "Brass" } }
+          ]
+        },
+        {
+          "id": "c-4",
+          "image": "images/opt/c-4.webp",
+          "thumb": "images/opt/c-4-480.webp",
+          "kicker": { "ru": "Для подвесных потолков", "uz": "Osma shiftlar uchun", "zh": "适用于吊顶", "en": "For suspended ceilings" },
+          "title": { "ru": "Ороситель с декоративной розеткой", "uz": "Dekorativ rozetkali purkagich", "zh": "带装饰罩喷头", "en": "Sprinkler with decorative rosette" },
+          "desc": { "ru": "Аккуратно смотрится в офисах, торговых залах и гостиницах.", "uz": "Ofis, savdo zallari va mehmonxonalarda ozoda ko'rinadi.", "zh": "在办公室、商场和酒店中外观整洁。", "en": "Looks neat in offices, shops and hotels." },
+          "specs": [
+            { "label": { "ru": "Колба", "uz": "Kolba", "zh": "玻璃球", "en": "Bulb" }, "value": "68 °C" },
+            { "label": { "ru": "Монтаж", "uz": "O'rnatish", "zh": "安装", "en": "Mounting" }, "value": { "ru": "Потолок", "uz": "Shift", "zh": "吊顶", "en": "Ceiling" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alarm",
+      "title": { "ru": "Пожарная сигнализация", "uz": "Yong'in signalizatsiyasi", "zh": "火灾报警系统", "en": "Fire alarm systems" },
+      "layout": "photo",
+      "items": [
+        {
+          "id": "a-1",
+          "image": "images/opt/a-1.webp",
+          "thumb": "images/opt/a-1-480.webp",
+          "kicker": { "ru": "Комплексное решение", "uz": "Kompleks yechim", "zh": "综合方案", "en": "All-in-one solution" },
+          "title": { "ru": "Охранная система для дома", "uz": "Uy uchun qo'riqlash tizimi", "zh": "家庭安防系统", "en": "Home security system" },
+          "desc": { "ru": "Датчики, видеонаблюдение, GSM-оповещение, домофон и управление шлагбаумом.", "uz": "Datchiklar, videokuzatuv, GSM-xabarnoma, domofon va shlagbaum boshqaruvi.", "zh": "探测器、视频监控、GSM报警、对讲及道闸控制。", "en": "Sensors, CCTV, GSM alerts, intercom and barrier control." },
+          "specs": [
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Комплекс", "uz": "Kompleks", "zh": "综合系统", "en": "Complete" } },
+            { "label": { "ru": "Связь", "uz": "Aloqa", "zh": "通讯", "en": "Connection" }, "value": "GSM" }
+          ]
+        },
+        {
+          "id": "a-2",
+          "image": "images/opt/a-2.webp",
+          "thumb": "images/opt/a-2-480.webp",
+          "kicker": { "ru": "Для любых объектов", "uz": "Har qanday obyekt uchun", "zh": "适用于各类场所", "en": "For any premises" },
+          "title": { "ru": "Комплект пожарной сигнализации", "uz": "Yong'in signalizatsiyasi to'plami", "zh": "火灾报警系统套装", "en": "Fire alarm kit" },
+          "desc": { "ru": "Приёмно-контрольный прибор, дымовые и тепловые извещатели, оповещатели и табло «Выход».", "uz": "Qabul-nazorat asbobi, tutun va issiqlik datchiklari, ogohlantirgichlar hamda «Chiqish» tablosi.", "zh": "报警控制器、感烟和感温探测器、声光报警器及“出口”指示牌。", "en": "Control panel, smoke and heat detectors, sounders and an EXIT sign." },
+          "specs": [
+            { "label": { "ru": "Состав", "uz": "Tarkibi", "zh": "组成", "en": "Contents" }, "value": { "ru": "Полный комплект", "uz": "To'liq to'plam", "zh": "全套", "en": "Full kit" } }
+          ]
+        },
+        {
+          "id": "a-3",
+          "image": "images/opt/a-3.webp",
+          "thumb": "images/opt/a-3-480.webp",
+          "kicker": { "ru": "Центр системы", "uz": "Tizim markazi", "zh": "系统核心", "en": "Heart of the system" },
+          "title": { "ru": "Приёмно-контрольный прибор", "uz": "Qabul-nazorat asbobi", "zh": "火灾报警控制器", "en": "Fire alarm control panel" },
+          "desc": { "ru": "Принимает сигналы от датчиков и показывает, в какой зоне тревога.", "uz": "Datchiklardan signal qabul qiladi va xavf qaysi zonada ekanini ko'rsatadi.", "zh": "接收探测器信号并显示报警所在区域。", "en": "Receives signals from detectors and shows which zone is in alarm." },
+          "specs": [
+            { "label": { "ru": "Зоны", "uz": "Zonalar", "zh": "防区", "en": "Zones" }, "value": "8" },
+            { "label": { "ru": "Питание", "uz": "Quvvat", "zh": "电源", "en": "Power" }, "value": { "ru": "220 В", "uz": "220 V", "zh": "220 V", "en": "220 V" } }
+          ]
+        },
+        {
+          "id": "a-4",
+          "image": "images/opt/a-4.webp",
+          "thumb": "images/opt/a-4-480.webp",
+          "kicker": { "ru": "Сирена + вспышка", "uz": "Sirena + chaqnash", "zh": "警报 + 闪光", "en": "Siren + strobe" },
+          "title": { "ru": "Светозвуковые оповещатели", "uz": "Yorug'lik-tovush ogohlantirgichlari", "zh": "声光报警器", "en": "Strobe sounders" },
+          "desc": { "ru": "Громкая сирена и яркая вспышка — тревогу заметят сразу.", "uz": "Baland sirena va yorqin chaqnash — xavf darhol seziladi.", "zh": "响亮警报加强光闪烁，第一时间引起注意。", "en": "A loud siren and bright strobe — nobody will miss the alarm." },
+          "specs": [
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Свет + звук", "uz": "Yorug'lik + tovush", "zh": "声 + 光", "en": "Light + sound" } },
+            { "label": { "ru": "Питание", "uz": "Quvvat", "zh": "电源", "en": "Power" }, "value": { "ru": "12 В", "uz": "12 V", "zh": "12 V", "en": "12 V" } }
+          ]
+        },
+        {
+          "id": "a-5",
+          "image": "images/opt/a-5.webp",
+          "thumb": "images/opt/a-5-480.webp",
+          "kicker": { "ru": "Охранный извещатель", "uz": "Qo'riqlash datchigi", "zh": "安防探测器", "en": "Intrusion detector" },
+          "title": { "ru": "Датчик разбития стекла", "uz": "Shisha sinishi datchigi", "zh": "玻璃破碎探测器", "en": "Glass break detector" },
+          "desc": { "ru": "Акустический датчик реагирует на звук разбитого стекла.", "uz": "Akustik datchik shisha sinish ovoziga javob beradi.", "zh": "声学探测器，感知玻璃破碎声。", "en": "Acoustic sensor that reacts to the sound of breaking glass." },
+          "specs": [
+            { "label": { "ru": "Бренд", "uz": "Brend", "zh": "品牌", "en": "Brand" }, "value": "Paradox" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Акустический", "uz": "Akustik", "zh": "声学", "en": "Acoustic" } }
+          ]
+        },
+        {
+          "id": "a-6",
+          "image": "images/opt/a-6.webp",
+          "thumb": "images/opt/a-6-480.webp",
+          "kicker": { "ru": "Точечный", "uz": "Nuqtali", "zh": "点型", "en": "Point-type" },
+          "title": { "ru": "Дымовой извещатель Dahua", "uz": "Dahua tutun datchigi", "zh": "大华感烟探测器", "en": "Dahua smoke detector" },
+          "desc": { "ru": "Датчик дыма для систем пожарной сигнализации.", "uz": "Yong'in signalizatsiyasi tizimlari uchun tutun datchigi.", "zh": "用于火灾报警系统的感烟探测器。", "en": "Smoke sensor for fire alarm systems." },
+          "specs": [
+            { "label": { "ru": "Бренд", "uz": "Brend", "zh": "品牌", "en": "Brand" }, "value": "Dahua" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Дымовой", "uz": "Tutun", "zh": "感烟", "en": "Smoke" } }
+          ]
+        },
+        {
+          "id": "a-7",
+          "image": "images/opt/a-7.webp",
+          "thumb": "images/opt/a-7-480.webp",
+          "kicker": { "ru": "Оптико-электронный", "uz": "Optik-elektron", "zh": "光电式", "en": "Photoelectric" },
+          "title": { "ru": "Дымовой извещатель", "uz": "Tutun datchigi", "zh": "感烟探测器", "en": "Smoke detector" },
+          "desc": { "ru": "Замечает задымление на ранней стадии, ещё до открытого огня.", "uz": "Tutunni ochiq olov paydo bo'lmasdan, erta bosqichda aniqlaydi.", "zh": "在明火出现之前及早发现烟雾。", "en": "Detects smoke early, before there are open flames." },
+          "specs": [
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Оптический", "uz": "Optik", "zh": "光电式", "en": "Optical" } },
+            { "label": { "ru": "Монтаж", "uz": "O'rnatish", "zh": "安装", "en": "Mounting" }, "value": { "ru": "Потолок", "uz": "Shift", "zh": "吸顶", "en": "Ceiling" } }
+          ]
+        },
+        {
+          "id": "a-8",
+          "image": "images/opt/a-8.webp",
+          "thumb": "images/opt/a-8-480.webp",
+          "kicker": { "ru": "Кнопка тревоги", "uz": "Xavf tugmasi", "zh": "报警按钮", "en": "Alarm button" },
+          "title": { "ru": "Ручной пожарный извещатель", "uz": "Qo'l yong'in datchigi", "zh": "手动火灾报警按钮", "en": "Manual call point" },
+          "desc": { "ru": "Запускает тревогу вручную, если человек первым заметил пожар.", "uz": "Yong'inni birinchi bo'lib ko'rgan odam xavf signalini qo'lda yoqadi.", "zh": "有人先发现火情时可手动触发报警。", "en": "Lets a person raise the alarm by hand if they spot the fire first." },
+          "specs": [
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Ручной", "uz": "Qo'lda", "zh": "手动", "en": "Manual" } },
+            { "label": { "ru": "Цвет", "uz": "Rang", "zh": "颜色", "en": "Colour" }, "value": { "ru": "Красный", "uz": "Qizil", "zh": "红色", "en": "Red" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radio",
+      "title": { "ru": "Рации и радиостанции", "uz": "Ratsiyalar va radiostansiyalar", "zh": "对讲机和无线电台", "en": "Two-way radios" },
+      "layout": "photo",
+      "items": [
+        {
+          "id": "r-2",
+          "image": "images/opt/r-2.webp",
+          "thumb": "images/opt/r-2-480.webp",
+          "kicker": { "ru": "Защищённые рации", "uz": "Himoyalangan ratsiyalar", "zh": "坚固型对讲机", "en": "Rugged radios" },
+          "title": "Motorola T82 Extreme",
+          "desc": { "ru": "Для работы и отдыха. В комплекте наушники, зарядка и сумка.", "uz": "Ish va dam olish uchun. To'plamda quloqchin, zaryadlovchi va sumka.", "zh": "适合工作和户外。附耳机、充电器和收纳包。", "en": "For work and leisure. Comes with earpieces, a charger and a bag." },
+          "specs": [
+            { "label": { "ru": "Дальность", "uz": "Masofa", "zh": "通话距离", "en": "Range" }, "value": { "ru": "до 5 км", "uz": "5 km gacha", "zh": "最远5公里", "en": "up to 5 km" } },
+            { "label": { "ru": "АКБ", "uz": "Batareya", "zh": "电池", "en": "Battery" }, "value": { "ru": "800 мА·ч", "uz": "800 mA·soat", "zh": "800 mAh", "en": "800 mAh" } },
+            { "label": { "ru": "В комплекте", "uz": "To'plamda", "zh": "套装", "en": "Included" }, "value": { "ru": "2 шт.", "uz": "2 dona", "zh": "2台", "en": "2 pcs" } }
+          ]
+        },
+        {
+          "id": "r-3",
+          "image": "images/opt/r-3.webp",
+          "thumb": "images/opt/r-3-480.webp",
+          "kicker": { "ru": "PMR446 · 0,5 Вт", "uz": "PMR446 · 0,5 W", "zh": "PMR446 · 0.5 W", "en": "PMR446 · 0.5 W" },
+          "title": "Motorola T82",
+          "desc": { "ru": "Надёжная пара раций: до 10 часов работы без подзарядки.", "uz": "Ishonchli ratsiyalar jufti: zaryadsiz 10 soatgacha ishlaydi.", "zh": "可靠的对讲机套装，一次充电续航约10小时。", "en": "A reliable pair of radios: up to 10 hours on a single charge." },
+          "specs": [
+            { "label": { "ru": "Дальность", "uz": "Masofa", "zh": "通话距离", "en": "Range" }, "value": { "ru": "до 5 км", "uz": "5 km gacha", "zh": "最远5公里", "en": "up to 5 km" } },
+            { "label": { "ru": "АКБ", "uz": "Batareya", "zh": "电池", "en": "Battery" }, "value": { "ru": "800 мА·ч", "uz": "800 mA·soat", "zh": "800 mAh", "en": "800 mAh" } },
+            { "label": { "ru": "В комплекте", "uz": "To'plamda", "zh": "套装", "en": "Included" }, "value": { "ru": "2 шт.", "uz": "2 dona", "zh": "2台", "en": "2 pcs" } }
+          ]
+        },
+        {
+          "id": "r-4",
+          "image": "images/opt/r-4.webp",
+          "thumb": "images/opt/r-4-480.webp",
+          "kicker": { "ru": "PMR446 · 0,5 Вт", "uz": "PMR446 · 0,5 W", "zh": "PMR446 · 0.5 W", "en": "PMR446 · 0.5 W" },
+          "title": "Motorola T72",
+          "desc": { "ru": "Ёмкий Li-ion аккумулятор и яркий экран — до 10 часов работы.", "uz": "Sig'imli Li-ion batareya va yorqin ekran — 10 soatgacha ishlaydi.", "zh": "大容量锂电池和清晰屏幕，续航约10小时。", "en": "Large Li-ion battery and a bright display — up to 10 hours of use." },
+          "specs": [
+            { "label": { "ru": "Дальность", "uz": "Masofa", "zh": "通话距离", "en": "Range" }, "value": { "ru": "до 2 км", "uz": "2 km gacha", "zh": "最远2公里", "en": "up to 2 km" } },
+            { "label": { "ru": "АКБ", "uz": "Batareya", "zh": "电池", "en": "Battery" }, "value": { "ru": "1130 мА·ч", "uz": "1130 mA·soat", "zh": "1130 mAh", "en": "1130 mAh" } },
+            { "label": { "ru": "В комплекте", "uz": "To'plamda", "zh": "套装", "en": "Included" }, "value": { "ru": "2 шт.", "uz": "2 dona", "zh": "2台", "en": "2 pcs" } }
+          ]
+        },
+        {
+          "id": "r-5",
+          "image": "images/opt/r-5.webp",
+          "thumb": "images/opt/r-5-480.webp",
+          "kicker": { "ru": "Водонепроницаемые", "uz": "Suv o'tkazmaydigan", "zh": "防水型", "en": "Waterproof" },
+          "title": "Motorola T92 H2O",
+          "desc": { "ru": "Защита IP67 — не боятся дождя, пыли и падения в воду.", "uz": "IP67 himoya — yomg'ir, chang va suvga tushishdan qo'rqmaydi.", "zh": "IP67防护，防雨、防尘、可落水。", "en": "IP67 rated — rain, dust and a drop in water are no problem." },
+          "specs": [
+            { "label": { "ru": "Защита", "uz": "Himoya", "zh": "防护", "en": "Protection" }, "value": "IP67" },
+            { "label": { "ru": "Дальность", "uz": "Masofa", "zh": "通话距离", "en": "Range" }, "value": { "ru": "до 5 км", "uz": "5 km gacha", "zh": "最远5公里", "en": "up to 5 km" } },
+            { "label": { "ru": "АКБ", "uz": "Batareya", "zh": "电池", "en": "Battery" }, "value": { "ru": "800 мА·ч", "uz": "800 mA·soat", "zh": "800 mAh", "en": "800 mAh" } }
+          ]
+        },
+        {
+          "id": "r-1",
+          "image": "images/opt/r-1.webp",
+          "thumb": "images/opt/r-1-480.webp",
+          "kicker": { "ru": "Любительские и профессиональные", "uz": "Havaskor va professional", "zh": "民用及专业机型", "en": "Consumer and professional" },
+          "title": { "ru": "Рации в ассортименте", "uz": "Ratsiyalar assortimentda", "zh": "各型号对讲机", "en": "Radios in stock" },
+          "desc": { "ru": "Motorola T42, T62, T82 и профессиональные модели — подберём под задачу.", "uz": "Motorola T42, T62, T82 va professional modellar — vazifangizga mos tanlaymiz.", "zh": "Motorola T42、T62、T82及专业机型，按需选配。", "en": "Motorola T42, T62, T82 and professional models — we'll pick the right one for the job." },
+          "specs": [
+            { "label": { "ru": "Стандарт", "uz": "Standart", "zh": "标准", "en": "Standard" }, "value": "PMR446" },
+            { "label": { "ru": "Мощность", "uz": "Quvvat", "zh": "功率", "en": "Output" }, "value": { "ru": "0,5 Вт", "uz": "0,5 W", "zh": "0.5 W", "en": "0.5 W" } }
+          ]
+        },
+        {
+          "id": "r-6",
+          "image": "images/opt/r-6.webp",
+          "thumb": "images/opt/r-6-480.webp",
+          "kicker": { "ru": "Компактные", "uz": "Ixcham", "zh": "小巧型", "en": "Compact" },
+          "title": "Motorola T42",
+          "desc": { "ru": "Лёгкие рации на батарейках AAA — для прогулок и мероприятий.", "uz": "AAA batareyali yengil ratsiyalar — sayr va tadbirlar uchun.", "zh": "使用AAA电池的轻便对讲机，适合出游和活动。", "en": "Lightweight radios on AAA batteries — for walks and events." },
+          "specs": [
+            { "label": { "ru": "Дальность", "uz": "Masofa", "zh": "通话距离", "en": "Range" }, "value": { "ru": "до 1 км", "uz": "1 km gacha", "zh": "最远1公里", "en": "up to 1 km" } },
+            { "label": { "ru": "Питание", "uz": "Quvvat", "zh": "电源", "en": "Power" }, "value": { "ru": "3 × AAA", "uz": "3 × AAA", "zh": "3节AAA", "en": "3 × AAA" } },
+            { "label": { "ru": "В комплекте", "uz": "To'plamda", "zh": "套装", "en": "Included" }, "value": { "ru": "2 шт.", "uz": "2 dona", "zh": "2台", "en": "2 pcs" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": { "ru": "А также у нас есть", "uz": "Shuningdek, bizda bor", "zh": "我们还提供", "en": "We also offer" },
+      "layout": "photo",
+      "items": [
+        {
+          "id": "o-1",
+          "image": "images/opt/o-1.webp",
+          "thumb": "images/opt/o-1-480.webp",
+          "kicker": { "ru": "Контроль входа", "uz": "Kirishni nazorat qilish", "zh": "出入控制", "en": "Access control" },
+          "title": { "ru": "Система кодового доступа", "uz": "Kodli kirish tizimi", "zh": "密码门禁系统", "en": "Keypad access system" },
+          "desc": { "ru": "Кодовые панели, кнопки выхода, доводчики, брелоки и карты доступа.", "uz": "Kodli panellar, chiqish tugmalari, eshik yopgichlar, breloklar va kirish kartalari.", "zh": "密码键盘、出门按钮、闭门器、钥匙扣和门禁卡。", "en": "Keypads, exit buttons, door closers, key fobs and access cards." },
+          "specs": [
+            { "label": { "ru": "Ключи", "uz": "Kalitlar", "zh": "钥匙", "en": "Keys" }, "value": "RFID" },
+            { "label": { "ru": "Состав", "uz": "Tarkibi", "zh": "组成", "en": "Contents" }, "value": { "ru": "Полный комплект", "uz": "To'liq to'plam", "zh": "全套", "en": "Full kit" } }
+          ]
+        },
+        {
+          "id": "o-2",
+          "image": "images/opt/o-2.webp",
+          "thumb": "images/opt/o-2-480.webp",
+          "kicker": { "ru": "Оповещение людей", "uz": "Odamlarni ogohlantirish", "zh": "人员疏散广播", "en": "Voice evacuation" },
+          "title": { "ru": "Аудиооповещение", "uz": "Ovozli xabarnoma", "zh": "应急广播系统", "en": "Public address" },
+          "desc": { "ru": "Громкоговорители, микрофоны и усилители для оповещения при эвакуации.", "uz": "Evakuatsiyada ogohlantirish uchun karnaylar, mikrofonlar va kuchaytirgichlar.", "zh": "扬声器、麦克风和功放，用于疏散广播。", "en": "Loudspeakers, microphones and amplifiers for evacuation announcements." },
+          "specs": [
+            { "label": { "ru": "Состав", "uz": "Tarkibi", "zh": "组成", "en": "Contents" }, "value": { "ru": "Динамики, усилитель", "uz": "Karnay, kuchaytirgich", "zh": "扬声器、功放", "en": "Speakers, amplifier" } }
+          ]
+        },
+        {
+          "id": "o-5",
+          "image": "images/opt/o-5.webp",
+          "thumb": "images/opt/o-5-480.webp",
+          "kicker": { "ru": "Для дома и офиса", "uz": "Uy va ofis uchun", "zh": "适用于住宅和办公", "en": "For home and office" },
+          "title": { "ru": "Охранно-пожарная сигнализация", "uz": "Qo'riqlash-yong'in signalizatsiyasi", "zh": "安防与火灾报警系统", "en": "Security & fire alarm" },
+          "desc": { "ru": "Датчики движения, дыма и протечки, GSM-модуль и пульт управления.", "uz": "Harakat, tutun va suv oqishi datchiklari, GSM-modul va boshqaruv pulti.", "zh": "移动、烟雾、漏水探测器，GSM模块和控制面板。", "en": "Motion, smoke and leak sensors, a GSM module and a control panel." },
+          "specs": [
+            { "label": { "ru": "Связь", "uz": "Aloqa", "zh": "通讯", "en": "Connection" }, "value": "GSM" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": { "ru": "Комплекс", "uz": "Kompleks", "zh": "综合系统", "en": "Complete" } }
+          ]
+        },
+        {
+          "id": "o-6",
+          "image": "images/opt/o-6.webp",
+          "thumb": "images/opt/o-6-480.webp",
+          "kicker": { "ru": "Всё в одном месте", "uz": "Hammasi bir joyda", "zh": "一站式服务", "en": "All in one place" },
+          "title": { "ru": "Безопасность «под ключ»", "uz": "«Kalit topshirish» xavfsizlik", "zh": "一站式安防方案", "en": "Turnkey safety" },
+          "desc": { "ru": "Подберём оборудование для дома, офиса или склада в одном месте.", "uz": "Uy, ofis yoki ombor uchun uskunalarni bir joyda tanlab beramiz.", "zh": "一站式为住宅、办公室或仓库选配设备。", "en": "We'll put together everything for your home, office or warehouse in one place." },
+          "specs": [
+            { "label": { "ru": "Объекты", "uz": "Obyektlar", "zh": "适用", "en": "Premises" }, "value": { "ru": "Дом, офис, склад", "uz": "Uy, ofis, ombor", "zh": "住宅、办公、仓库", "en": "Home, office, warehouse" } }
+          ]
+        },
+        {
+          "id": "o-3",
+          "image": "images/opt/o-3.webp",
+          "thumb": "images/opt/o-3-480.webp",
+          "kicker": { "ru": "Световые указатели", "uz": "Yorug'lik ko'rsatkichlari", "zh": "发光指示", "en": "Illuminated signs" },
+          "title": { "ru": "Указательные таблички", "uz": "Ko'rsatkich tablolar", "zh": "疏散指示牌", "en": "Exit signs" },
+          "desc": { "ru": "Табло «Выход / Exit / Chiqish» со стрелками направления эвакуации.", "uz": "Evakuatsiya yo'nalishi strelkalari bilan «Chiqish / Exit / Выход» tablolari.", "zh": "带疏散方向箭头的“出口 / Exit / Chiqish”指示牌。", "en": "“Выход / Exit / Chiqish” signs with evacuation direction arrows." },
+          "specs": [
+            { "label": { "ru": "Питание", "uz": "Quvvat", "zh": "电源", "en": "Power" }, "value": { "ru": "12–220 В", "uz": "12–220 V", "zh": "12–220 V", "en": "12–220 V" } },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": "LED" }
+          ]
+        },
+        {
+          "id": "o-4",
+          "image": "images/opt/o-4.webp",
+          "thumb": "images/opt/o-4-480.webp",
+          "kicker": { "ru": "Эвакуационные", "uz": "Evakuatsiya uchun", "zh": "应急疏散", "en": "Evacuation" },
+          "title": { "ru": "Табло «Выход»", "uz": "«Chiqish» tablosi", "zh": "“出口”指示灯", "en": "EXIT signs" },
+          "desc": { "ru": "Светодиодные табло с надписями на трёх языках.", "uz": "Uch tildagi yozuvli svetodiodli tablolar.", "zh": "带三种语言文字的LED指示灯。", "en": "LED signs with text in three languages." },
+          "specs": [
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": "LED" },
+            { "label": { "ru": "Языки", "uz": "Tillar", "zh": "语言", "en": "Languages" }, "value": "UZ · EN · RU" }
+          ]
+        },
+        {
+          "id": "o-7",
+          "image": "images/opt/o-7.webp",
+          "thumb": "images/opt/o-7-480.webp",
+          "kicker": { "ru": "Камеры и регистраторы", "uz": "Kameralar va registratorlar", "zh": "摄像机和录像机", "en": "Cameras and recorders" },
+          "title": { "ru": "Видеонаблюдение Hikvision", "uz": "Hikvision videokuzatuv", "zh": "海康威视视频监控", "en": "Hikvision CCTV" },
+          "desc": { "ru": "Купольные и уличные камеры, видеорегистраторы для любых объектов.", "uz": "Har qanday obyekt uchun gumbazsimon va ko'cha kameralari, videoregistratorlar.", "zh": "半球和室外摄像机及录像机，适用于各类场所。", "en": "Dome and outdoor cameras plus video recorders for any premises." },
+          "specs": [
+            { "label": { "ru": "Бренд", "uz": "Brend", "zh": "品牌", "en": "Brand" }, "value": "Hikvision" },
+            { "label": { "ru": "Тип", "uz": "Turi", "zh": "类型", "en": "Type" }, "value": "IP / Turbo HD" }
+          ]
+        },
+        {
+          "id": "o-8",
+          "image": "images/opt/o-8.webp",
+          "thumb": "images/opt/o-8-480.webp",
+          "kicker": { "ru": "Под ключ", "uz": "Kalit topshirish", "zh": "交钥匙方案", "en": "Turnkey" },
+          "title": { "ru": "Комплекты видеонаблюдения", "uz": "Videokuzatuv to'plamlari", "zh": "视频监控套装", "en": "CCTV kits" },
+          "desc": { "ru": "Камеры, регистраторы, домофоны, СКУД, мониторы и жёсткие диски.", "uz": "Kameralar, registratorlar, domofonlar, kirish nazorati, monitorlar va qattiq disklar.", "zh": "摄像机、录像机、对讲、门禁、显示器和硬盘。", "en": "Cameras, recorders, intercoms, access control, monitors and hard drives." },
+          "specs": [
+            { "label": { "ru": "Состав", "uz": "Tarkibi", "zh": "组成", "en": "Contents" }, "value": { "ru": "Полный комплект", "uz": "To'liq to'plam", "zh": "全套", "en": "Full kit" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

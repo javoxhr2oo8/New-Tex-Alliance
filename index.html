@@ -5,530 +5,180 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="format-detection" content="telephone=no">
-  <title>NTA - Пожарная Безопасность</title>
-  <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
+  <meta name="theme-color" content="#120708">
+  <meta name="description" content="New Tex Alliance — оборудование для пожарной и охранной безопасности в Ташкенте: огнетушители, пожарные рукава, краны, шкафы, сигнализация, рации.">
+  <title>NTA — Пожарная безопасность</title>
+  <link rel="icon" type="image/png" href="images/opt/favicon.png">
+  <link rel="apple-touch-icon" href="images/opt/apple-touch-icon.png">
+  <link rel="preconnect" href="https://flagcdn.com">
+  <link rel="preload" as="image" href="images/opt/logo-512.webp">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <nav class="sticky-nav" id="stickyNav">
-    <div class="sticky-nav-inner">
-      <div class="brand-group">
-        <img src="./LOGO NTA.png" alt="NTA Logo" class="sticky-logo-img">
-        <span class="sticky-logo-text">NTA</span>
-      </div>
-
-      <!-- DROPDOWN В ШАПКЕ -->
-      <div class="custom-dropdown" id="stickyLangDropdown">
-        <div class="dropdown-selected">
-          <img src="https://flagcdn.com/w40/ru.png" alt="flag" class="current-flag">
-          <span class="current-lang-text">RU</span>
-          <svg class="dropdown-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M6 9l6 6 6-6" />
-          </svg>
-        </div>
-        <div class="dropdown-options">
-          <div class="dropdown-option" data-lang="ru">
-            <img src="https://flagcdn.com/w40/ru.png" alt="ru"> RU
+  <div class="sticky-nav" id="stickyNav">
+    <div class="site-header site-header--light">
+      <a class="sh-brand" href="#top" aria-label="New Tex Alliance">
+        <span class="sh-logo"><img src="images/opt/logo-96.webp" width="36" height="36" alt=""></span>
+        <span class="sh-name"><b>New Tex Alliance</b><small data-i18n="brandTag">Пожарная безопасность · с 2015</small></span>
+      </a>
+      <nav class="sh-links" aria-label="Разделы">
+        <a href="#catalog" data-i18n="navCatalog">Каталог</a>
+        <a href="#contacts" data-i18n="navContacts">Контакты</a>
+        <a href="https://t.me/ntauz" class="price-link" target="_blank" rel="noopener" data-i18n="navPrices">Цены</a>
+      </nav>
+      <div class="sh-actions">
+        <a class="sh-phone" href="tel:+998977517886" aria-label="Позвонить">
+          <span class="sh-phone-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></span>
+          <span class="sh-phone-text" data-i18n="callNow">Позвонить</span>
+        </a>
+        <div class="lang-dropdown lang-dropdown--light" id="stickyLangDropdown">
+            <button class="lang-toggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Язык / Til / 语言">
+              <img src="https://flagcdn.com/w40/ru.png" width="24" height="24" alt="" class="current-flag">
+              <span class="current-lang-text">RU</span>
+              <svg class="dropdown-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <ul class="lang-options" role="listbox">
+              <li class="lo-head" role="presentation">Язык · Til · 语言 · Language</li>
+              <li role="option" data-lang="ru"><img src="https://flagcdn.com/w40/ru.png" width="28" height="28" alt="" loading="lazy"><span class="lo-text"><b>Русский</b><small>RU</small></span><svg class="lo-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+              <li role="option" data-lang="uz"><img src="https://flagcdn.com/w40/uz.png" width="28" height="28" alt="" loading="lazy"><span class="lo-text"><b>O'zbekcha</b><small>UZ</small></span><svg class="lo-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+              <li role="option" data-lang="zh"><img src="https://flagcdn.com/w40/cn.png" width="28" height="28" alt="" loading="lazy"><span class="lo-text"><b>中文</b><small>ZH</small></span><svg class="lo-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+              <li role="option" data-lang="en"><img src="https://flagcdn.com/w40/gb.png" width="28" height="28" alt="" loading="lazy"><span class="lo-text"><b>English</b><small>EN</small></span><svg class="lo-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+            </ul>
           </div>
-          <div class="dropdown-option" data-lang="uz">
-            <img src="https://flagcdn.com/w40/uz.png" alt="uz"> UZ
-          </div>
-          <div class="dropdown-option" data-lang="zh">
-            <img src="https://flagcdn.com/w40/cn.png" alt="zh"> ZH
-          </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-tiles">
+        <img class="hero-tile" src="images/opt/tile-op-3.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:3%;--y:9%;--s:170;--r:-10deg;--d:0s">
+        <img class="hero-tile" src="images/opt/tile-hose-1.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:15%;--y:47%;--s:140;--r:8deg;--d:1.2s">
+        <img class="hero-tile" src="images/opt/tile-valve-brass.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:2%;--y:67%;--s:185;--r:6deg;--d:2.1s">
+        <img class="hero-tile" src="images/opt/tile-r-5.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:19%;--y:3%;--s:120;--r:13deg;--d:0.6s">
+        <img class="hero-tile" src="images/opt/tile-a-8.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:23%;--y:79%;--s:125;--r:-7deg;--d:1.8s">
+        <img class="hero-tile" src="images/opt/tile-ou-5.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:80%;--y:7%;--s:165;--r:9deg;--d:0.9s">
+        <img class="hero-tile" src="images/opt/tile-fittings.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:71%;--y:31%;--s:120;--r:-12deg;--d:2.4s">
+        <img class="hero-tile" src="images/opt/tile-c-2.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:87%;--y:40%;--s:180;--r:-5deg;--d:0.3s">
+        <img class="hero-tile" src="images/opt/tile-hydrants.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:74%;--y:69%;--s:150;--r:11deg;--d:1.5s">
+        <img class="hero-tile" src="images/opt/tile-r-4.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:89%;--y:81%;--s:120;--r:-14deg;--d:2.7s">
+        <img class="hero-tile" src="images/opt/tile-y-5.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:35%;--y:87%;--s:105;--r:10deg;--d:1.1s">
+        <img class="hero-tile" src="images/opt/tile-y-3.webp" width="260" height="260" alt="" decoding="async" fetchpriority="low" style="--x:57%;--y:89%;--s:115;--r:-9deg;--d:0.4s">
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-glow hero-glow--1"></div>
+      <div class="hero-glow hero-glow--2"></div>
+      <div class="hero-glow hero-glow--3"></div>
+      <div class="hero-grid"></div>
+      <canvas class="hero-embers" id="heroEmbers"></canvas>
+      <div class="hero-heat"></div>
+    </div>
+
+    <div class="hero-bar">
+      <div class="site-header site-header--dark">
+        <a class="sh-brand" href="#top" aria-label="New Tex Alliance">
+          <span class="sh-logo"><img src="images/opt/logo-96.webp" width="36" height="36" alt=""></span>
+          <span class="sh-name"><b>New Tex Alliance</b><small data-i18n="brandTag">Пожарная безопасность · с 2015</small></span>
+        </a>
+        <nav class="sh-links" aria-label="Разделы">
+          <a href="#catalog" data-i18n="navCatalog">Каталог</a>
+          <a href="#contacts" data-i18n="navContacts">Контакты</a>
+          <a href="https://t.me/ntauz" class="price-link" target="_blank" rel="noopener" data-i18n="navPrices">Цены</a>
+        </nav>
+        <div class="sh-actions">
+          <a class="sh-phone" href="tel:+998977517886" aria-label="Позвонить">
+            <span class="sh-phone-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></span>
+            <span class="sh-phone-text" data-i18n="callNow">Позвонить</span>
+          </a>
+          <div class="lang-dropdown lang-dropdown--glass" id="headerLangDropdown">
+              <button class="lang-toggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Язык / Til / 语言">
+                <img src="https://flagcdn.com/w40/ru.png" width="24" height="24" alt="" class="current-flag">
+                <span class="current-lang-text">RU</span>
+                <svg class="dropdown-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <ul class="lang-options" role="listbox">
+                <li class="lo-head" role="presentation">Язык · Til · 语言 · Language</li>
+                <li role="option" data-lang="ru"><img src="https://flagcdn.com/w40/ru.png" width="28" height="28" alt="" loading="lazy"><span class="lo-text"><b>Русский</b><small>RU</small></span><svg class="lo-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+                <li role="option" data-lang="uz"><img src="https://flagcdn.com/w40/uz.png" width="28" height="28" alt="" loading="lazy"><span class="lo-text"><b>O'zbekcha</b><small>UZ</small></span><svg class="lo-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+                <li role="option" data-lang="zh"><img src="https://flagcdn.com/w40/cn.png" width="28" height="28" alt="" loading="lazy"><span class="lo-text"><b>中文</b><small>ZH</small></span><svg class="lo-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+                <li role="option" data-lang="en"><img src="https://flagcdn.com/w40/gb.png" width="28" height="28" alt="" loading="lazy"><span class="lo-text"><b>English</b><small>EN</small></span><svg class="lo-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+              </ul>
+            </div>
         </div>
       </div>
     </div>
-  </nav>
 
-  <header class="header">
-
-    <div class="top-left-brand glass-panel">
-      <!-- <img src="LOGO NTA.png" alt="NTA Logo" class="corner-logo-img"> -->
-      <h1 data-i18n="mainTitle">New Tex Alliance</h1>
+    <div class="hero-content">
+      <div class="hero-logo-wrap">
+        <img class="hero-logo" src="images/opt/logo-512.webp" width="512" height="512" alt="Логотип NTA" fetchpriority="high">
+      </div>
+      <h1 class="hero-title" data-i18n="heroText">Оборудование для пожарной и охранной безопасности</h1>
+      <p class="hero-title-cn" lang="zh">消防和安防设备</p>
+      <p class="hero-subtitle" data-i18n="subtitle">Ваш надёжный поставщик противопожарного оборудования</p>
+      <div class="hero-actions">
+        <a href="https://t.me/ntauz" class="btn btn--primary price-link" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 4.3 2.9 11.5c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.9 3.6c.9.5 1.5.2 1.8-.8l3.2-15.1c.3-1.3-.5-1.9-1.6-1.6zM9.3 14.3l9.4-5.9c.5-.3.9-.1.5.2l-8 7.2-.3 3.4-1.6-4.9z"/></svg>
+          <span data-i18n="callBtn">Узнать цены</span>
+        </a>
+        <a href="#catalog" class="btn btn--ghost" data-i18n="catalog">Каталог</a>
+      </div>
+      <ul class="hero-stats">
+        <li><b>2015</b><span data-i18n="statSince">год основания</span></li>
+        <li><b id="statProducts">50+</b><span data-i18n="statProducts">товаров в каталоге</span></li>
+        <li><b id="statCats">8</b><span data-i18n="statCats">категорий</span></li>
+      </ul>
     </div>
 
-    <div class="custom-dropdown lang-switch glass-panel" id="headerLangDropdown">
-      <div class="dropdown-selected">
-        <img src="https://flagcdn.com/w40/ru.png" alt="flag" class="current-flag">
-        <span class="current-lang-text">RU</span>
-        <svg class="dropdown-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-          stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M6 9l6 6 6-6" />
-        </svg>
-      </div>
-      <div class="dropdown-options">
-        <div class="dropdown-option" data-lang="ru">
-          <img src="https://flagcdn.com/w40/ru.png" alt="ru"> RU
-        </div>
-        <div class="dropdown-option" data-lang="uz">
-          <img src="https://flagcdn.com/w40/uz.png" alt="uz"> UZ
-        </div>
-        <div class="dropdown-option" data-lang="zh">
-          <img src="https://flagcdn.com/w40/cn.png" alt="zh"> ZH
-        </div>
-      </div>
-    </div>
-
-    <div class="slider">
-      <div class="slide active"
-        style="background-image: url('https://cs11.pikabu.ru/post_img/big/2018/08/11/1/1533940137194892564.jpg');">
-      </div>
-      <div class="slide" style="background-image: url('./images/hero-img-3.jpg');"></div>
-      <div class="slide" style="background-image: url('./images/hero-img-2.jpg');"></div>
-    </div>
-
-    <div class="header-content glass-panel">
-      <div class="hero-texts-wrp">
-        <img class="hero-logo" src="./LOGO NTA.png" alt="">
-        <h2 class="hero-text" data-i18n="heroText">
-          ОБОРУДОВАНИЕ ДЛЯ ПОЖАРНОЙ И ОХРАННОЙ БЕЗОПАСНОСТИ
-        </h2>
-        <h2 class="hero-text">
-          消防和安防设备
-        </h2>
-      </div>
-      <p class="subtitle" data-i18n="subtitle">Мы</p>
-      <div class="hero-actions-wrapper">
-        <a href="https://t.me/ntauz" class="btn" data-i18n="callBtn">ЦЕНЫ</a>
-        <a href="https://t.me/ntachina" class="btn" style="display:none;">价格</a>
-        <a href="#main" class="btn" data-i18n="catalog">Каталог</a>
-      </div>
-    </div>
-
-    <div class="scroll-indicator" id="scrollIndicator">
-      <span class="scroll-text" data-i18n="scrollHint">Смотреть ниже</span>
-      <div class="scroll-arrow">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-          <path d="M12 5v14M5 12l7 7 7-7" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round" />
-        </svg>
-      </div>
-    </div>
+    <a href="#catalog" class="scroll-hint" aria-label="Каталог ниже">
+      <span class="scroll-hint-mouse" aria-hidden="true"><i></i></span>
+      <span class="scroll-hint-text" data-i18n="scrollHint">Каталог ниже</span>
+      <span class="scroll-hint-arrows" aria-hidden="true"><i></i><i></i></span>
+    </a>
   </header>
 
-  <main class="container" id="main">
-
-    <h2 class="section-title" data-i18n="catExtinguishers">Огнетушители</h2>
-    <div class="products-grid">
-
-      <div class="product-card fade-in">
-        <img src="./images/ОП-3.jpeg" alt="ОП-3">
-        <div class="product-info">
-          <h3 data-i18n="op3Title">ОП-3</h3>
-          <div class="sub-title-and-kg-wrp">
-            <p class="specs" data-i18n="specOp">Огнетушитель порошковый</p>
-            <div class="kg-product-wrp">
-              <span class="specs">3</span>
-              <span class="specs" data-i18n="kg">Кг</span>
-            </div>
+  <div class="page-sheet">
+  <span class="sheet-sentinel" aria-hidden="true"></span>
+  <main class="container" id="catalog">
+    <div class="catalog-layout">
+      <aside class="cat-side" aria-label="Категории каталога">
+        <div class="cat-side-inner">
+          <div class="cat-search cat-search--side" role="search">
+            <svg class="cat-search-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            <input class="cat-search-input" type="search" inputmode="search" autocomplete="off" placeholder="Поиск по каталогу" data-i18n-ph="searchPh" aria-label="Поиск по каталогу">
+            <button class="cat-search-clear" type="button" aria-label="Очистить" hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          </div>
+          <div class="cat-side-card">
+            <p class="cat-side-title" data-i18n="catalog">Каталог</p>
+            <ul class="cat-side-list" id="catLinks"></ul>
+          </div>
+          <div class="side-cta">
+            <p class="side-cta-title" data-i18n="sideCtaTitle">Нужна консультация?</p>
+            <p class="side-cta-text" data-i18n="sideCtaText">Подберём оборудование под ваш объект и быстро рассчитаем цену.</p>
+            <a class="side-cta-btn side-cta-btn--call" href="tel:+998977517886"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg><span data-i18n="callNow">Позвонить</span></a>
+            <a class="side-cta-btn side-cta-btn--tg price-link" href="https://t.me/ntauz" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 4.3 2.9 11.5c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.9 3.6c.9.5 1.5.2 1.8-.8l3.2-15.1c.3-1.3-.5-1.9-1.6-1.6zM9.3 14.3l9.4-5.9c.5-.3.9-.1.5.2l-8 7.2-.3 3.4-1.6-4.9z"/></svg><span>Telegram</span></a>
           </div>
         </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/ОП-4.jpg" alt="ОП-4">
-        <div class="product-info">
-          <h3 data-i18n="op4Title">ОП-4</h3>
-          <div class="sub-title-and-kg-wrp">
-            <p class="specs" data-i18n="specOp">Огнетушитель порошковый</p>
-            <div class="kg-product-wrp">
-              <span class="specs">4</span>
-              <span class="specs" data-i18n="kg">Кг</span>
-            </div>
+      </aside>
+      <div class="catalog-main">
+    <nav class="cat-nav" aria-label="Категории">
+          <div class="cat-search cat-search--mobile" role="search">
+            <svg class="cat-search-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            <input class="cat-search-input" type="search" inputmode="search" autocomplete="off" placeholder="Поиск по каталогу" data-i18n-ph="searchPh" aria-label="Поиск по каталогу">
+            <button class="cat-search-clear" type="button" aria-label="Очистить" hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
           </div>
+      <div class="cat-nav-track" id="catChips"></div>
+    </nav>
+
+    <div id="catalogSections" aria-live="polite">
+          <p class="catalog-loading" data-i18n="catalogLoading">Загружаем каталог…</p>
         </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/ОП-5.jpg" alt="ОП-5">
-        <div class="product-info">
-          <h3 data-i18n="op5Title">ОП-5</h3>
-          <div class="sub-title-and-kg-wrp">
-            <p class="specs" data-i18n="specOp">Огнетушитель порошковый</p>
-            <div class="kg-product-wrp">
-              <span class="specs">5</span>
-              <span class="specs" data-i18n="kg">Кг</span>
-            </div>
-          </div>
+        <div class="search-empty" hidden>
+          <div class="search-empty-ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8.5 8.5l5 5M13.5 8.5l-5 5"/></svg></div>
+          <p class="search-empty-title" data-i18n="searchEmptyT">Ничего не найдено</p>
+          <p class="search-empty-text" data-i18n="searchEmptyS">Попробуйте другой запрос или позвоните нам — подберём нужное оборудование.</p>
+          <a class="side-cta-btn side-cta-btn--call search-empty-btn" href="tel:+998977517886"><span data-i18n="callNow">Позвонить</span></a>
         </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/ОП-8.jpg" alt="ОП-8">
-        <div class="product-info">
-          <h3 data-i18n="op8Title">ОП-8</h3>
-          <div class="sub-title-and-kg-wrp">
-            <p class="specs" data-i18n="specOp">Огнетушитель порошковый</p>
-            <div class="kg-product-wrp">
-              <span class="specs">8</span>
-              <span class="specs" data-i18n="kg">Кг</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/ОП-10.jpg" alt="ОП-10">
-        <div class="product-info">
-          <h3 data-i18n="op10Title">ОП-10</h3>
-          <div class="sub-title-and-kg-wrp">
-            <p class="specs" data-i18n="specOp">Огнетушитель порошковый</p>
-            <div class="kg-product-wrp">
-              <span class="specs">10</span>
-              <span class="specs" data-i18n="kg">Кг</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/ОП-25.jpg" alt="ОП-25 и ОП-50">
-        <div class="product-info">
-          <h3 data-i18n="op25Title">ОП-25 и ОП-50</h3>
-          <div class="sub-title-and-kg-wrp">
-            <p class="specs" data-i18n="specOpLarge">Огнетушитель порошковый</p>
-            <div class="kg-product-wrp">
-              <span class="specs">25</span>
-              <span class="specs" data-i18n="kg">Кг</span>
-            </div>
-
-            <span class="specs">/</span>
-
-            <div class="kg-product-wrp">
-              <span class="specs">50</span>
-              <span class="specs" data-i18n="kg">Кг</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/ОУ-2.jpg" alt="ОУ-2">
-        <div class="product-info">
-          <h3 data-i18n="ou2Title">ОУ-2</h3>
-          <div class="sub-title-and-kg-wrp">
-            <p class="specs" data-i18n="specOu">Огнетушитель с углекислым газом</p>
-            <div class="kg-product-wrp">
-              <span class="specs">2</span>
-              <span class="specs" data-i18n="kg">Кг</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/ОУ-3.jpg" alt="ОУ-3">
-        <div class="product-info">
-          <h3 data-i18n="ou3Title">ОУ-3</h3>
-          <div class="sub-title-and-kg-wrp">
-            <p class="specs" data-i18n="specOu">Огнетушитель с углекислым газом</p>
-            <div class="kg-product-wrp">
-              <span class="specs">3</span>
-              <span class="specs" data-i18n="kg">Кг</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/ОУ-5.jpg" alt="ОУ-5">
-        <div class="product-info">
-          <h3 data-i18n="ou5Title">ОУ-5</h3>
-          <div class="sub-title-and-kg-wrp">
-            <p class="specs" data-i18n="specOu">Огнетушитель с углекислым газом</p>
-            <div class="kg-product-wrp">
-              <span class="specs">5</span>
-              <span class="specs" data-i18n="kg">Кг</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/ОУ-10.jpg" alt="ОУ-10">
-        <div class="product-info">
-          <h3 data-i18n="ou10Title">ОУ-10</h3>
-          <div class="sub-title-and-kg-wrp">
-            <p class="specs" data-i18n="specOu">Огнетушитель с углекислым газом</p>
-            <div class="kg-product-wrp">
-              <span class="specs">10</span>
-              <span class="specs" data-i18n="kg">Кг</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <h2 class="section-title" data-i18n="catHoses">Пожарные рукава</h2>
-    <div class="products-grid">
-
-      <!-- Рукав 50 (1.0 бар) -->
-      <div class="product-card fade-in">
-        <img src="./images/Пожарный-рукав-1.jpg" alt="Рукав 50 1.0">
-        <div class="product-info">
-          <h3 data-i18n="hoseTitle">Пожарный рукав (шланг)</h3>
-          <div class="specs-list">
-            <p class="specs"><span data-i18n="labelDiameter"></span> 50</p>
-            <p class="specs"><span data-i18n="labelPressure"></span> <span data-i18n="pressure_10"></span></p>
-            <p class="specs"><span data-i18n="labelLength"></span> 20 <span data-i18n="unitMeter"></span></p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Рукав 50 (1.6 бар) -->
-      <div class="product-card fade-in">
-        <img src="./images/Пожарный рукав-2.jpg" alt="Рукав 50 1.6">
-        <div class="product-info">
-          <h3 data-i18n="hoseTitle">Пожарный рукав (шланг)</h3>
-          <div class="specs-list">
-            <p class="specs"><span data-i18n="labelDiameter"></span> 50</p>
-            <p class="specs"><span data-i18n="labelPressure"></span> <span data-i18n="pressure_16"></span></p>
-            <p class="specs"><span data-i18n="labelLength"></span> 20 <span data-i18n="unitMeter"></span></p>
-            <p class="specs" data-i18n="fittings_50"></p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Рукав 65 (1.0 бар) -->
-      <div class="product-card fade-in">
-        <img src="./images/рукава-1.jpg" alt="Рукав 65 1.0">
-        <div class="product-info">
-          <h3 data-i18n="hoseTitle">Пожарный рукав (шланг)</h3>
-          <div class="specs-list">
-            <p class="specs"><span data-i18n="labelDiameter"></span> 65</p>
-            <p class="specs"><span data-i18n="labelPressure"></span> <span data-i18n="pressure_10"></span></p>
-            <p class="specs"><span data-i18n="labelLength"></span> 20 <span data-i18n="unitMeter"></span></p>
-            <p class="specs" data-i18n="fittings_65"></p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Рукав 65 (1.6 бар) -->
-      <div class="product-card fade-in">
-        <img src="./images/Пожарный рукав-4.jpg" alt="Рукав 65 1.6">
-        <div class="product-info">
-          <h3 data-i18n="hoseTitle">Пожарный рукав (шланг)</h3>
-          <div class="specs-list">
-            <p class="specs"><span data-i18n="labelDiameter"></span> 65</p>
-            <p class="specs"><span data-i18n="labelPressure"></span> <span data-i18n="pressure_16"></span></p>
-            <p class="specs"><span data-i18n="labelLength"></span> 20 <span data-i18n="unitMeter"></span></p>
-            <p class="specs" data-i18n="fittings_65"></p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Рукав 80 (1.6 бар) -->
-      <div class="product-card fade-in">
-        <img src="./images/Пожарный рукав-5.jpg" alt="Рукав 80">
-        <div class="product-info">
-          <h3 data-i18n="hoseTitle">Пожарный рукав (шланг)</h3>
-          <div class="specs-list">
-            <p class="specs"><span data-i18n="labelDiameter"></span> 80</p>
-            <p class="specs"><span data-i18n="labelPressure"></span> <span data-i18n="pressure_16"></span></p>
-            <p class="specs"><span data-i18n="labelLength"></span> 20 <span data-i18n="unitMeter"></span></p>
-            <p class="specs" data-i18n="fittings_80_no"></p>
-          </div>
-        </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/рукава-2.jpg" alt="Рукав 80">
-        <div class="product-info">
-          <h3 data-i18n="hoseTitle">Пожарный рукав (шланг)</h3>
-        </div>
-      </div>
-
-    </div>
-
-    <h2 class="section-title" data-i18n="catFittings">Пожарные краны, гидранты и фитинги</h2>
-    <div class="products-grid col-4-grid">
-
-      <div class="product-card fade-in">
-        <img src="./images/Пожарный кран-1.jpg" alt="Кран чугун">
-        <div class="product-info">
-          <h3 data-i18n="valveIronTitle">Пожарный кран (чугун)</h3>
-          <p class="specs" data-i18n="specValve">Модели ДУ-50 и ДУ-65</p>
-        </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/Пожарный кран-2.jpg" alt="Кран латунь">
-        <div class="product-info">
-          <h3 data-i18n="valveBrassTitle">Пожарный кран (латунь)</h3>
-          <p class="specs" data-i18n="specValve">Модели ДУ-50 и ДУ-65</p>
-        </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/Фитинги пожарные.jpg" alt="Фитинги">
-        <div class="product-info">
-          <h3 data-i18n="fittingsTitle">Фитинги пожарные</h3>
-          <p class="specs" data-i18n="specFitting">Из алюминия</p>
-        </div>
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/kran-1.jpg" alt="Фитинги">
-      </div>
-
-    </div>
-
-    <h2 class="section-title" data-i18n="sc4Title">Пожарные щиты и шкафы</h2>
-    <div class="products-grid col-4-grid">
-
-      <div class="product-card fade-in">
-        <img src="./images/y-1.jpg" alt="Кран чугун">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/y-2.jpg" alt="Кран латунь">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/y-3.jpg" alt="Фитинги">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/y-4.jpg" alt="Фитинги">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/y-5.jpg" alt="Фитинги">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/y-6.jpg" alt="Фитинги">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/y-7.jpg" alt="Фитинги">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/y-8.jpg" alt="Фитинги">
-      </div>
-
-    </div>
-
-    <h2 class="section-title" data-i18n="sc5Title">Система автоматического пожаро тушения</h2>
-    <div class="products-grid col-4-grid">
-      <div class="product-card fade-in">
-        <img src="./images/c-1.jpg" alt="Рукав 50 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/c-2.jpg" alt="Рукав 50 1.6">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/c-3.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/c-4.jpg" alt="Рукав 65 1.0">
-      </div>
-
-    </div>
-
-    <h2 class="section-title" data-i18n="sc6Title">Противопожарная сигнализация</h2>
-    <div class="products-grid col-4-grid">
-      <div class="product-card fade-in">
-        <img src="./images/a-1.jpg" alt="Рукав 50 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/a-2.jpg" alt="Рукав 50 1.6">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/a-3.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/a-4.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/a-5.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/a-6.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/a-7.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/a-8.jpg" alt="Рукав 65 1.0">
-      </div>
-
-    </div>
-
-    <h2 class="section-title" data-i18n="sc7Title">РАЦИИ - РАДИОСТАНЦИИ</h2>
-    <div class="products-grid col-4-grid">
-      <div class="product-card fade-in">
-        <img src="./images/r-2.jpg" alt="Рукав 50 1.6">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/r-3.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/r-4.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/r-5.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/r-1.jpg" alt="Рукав 50 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/r-6.jpg" alt="Рукав 65 1.0">
-      </div>
-    </div>
-
-    <h2 class="section-title" data-i18n="sc8Title">А ТАКЖЕ, У НАС ИМЕЕТСЯ...</h2>
-    <div class="products-grid col-4-grid">
-      <div class="product-card fade-in">
-        <img src="./images/o-1.jpg" alt="Рукав 50 1.6">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/o-2.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/o-5.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/o-6.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/o-3.jpg" alt="Рукав 50 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/o-4.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/o-7.jpg" alt="Рукав 65 1.0">
-      </div>
-
-      <div class="product-card fade-in">
-        <img src="./images/o-8.jpg" alt="Рукав 65 1.0">
       </div>
     </div>
   </main>
@@ -593,66 +243,67 @@
     </div>
   </section> -->
 
-  <footer class="footer">
+  <footer class="footer" id="contacts">
     <div class="footer-container">
-      <div class="footer-col">
-        <h3 class="footer-logo">OOO "NEW TEX ALLIANCE"</h3>
-        <p class="footer-desc" data-i18n="footerAbout">Надежная защита для вашего дома и бизнеса. Качество, проверенное
-          временем.</p>
-        <div class="map-container"
-          style="width: 400px; margin-top: 10px; overflow: hidden; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-          <iframe
+      <div class="footer-col footer-about">
+        <div class="footer-brand">
+          <img src="images/opt/logo-96.webp" width="56" height="56" alt="" loading="lazy" class="footer-logo-img">
+          <p class="footer-logo">ООО «New Tex Alliance»</p>
+        </div>
+        <p class="footer-desc" data-i18n="footerAbout">Надёжная защита для вашего дома и бизнеса. Качество, проверенное временем.</p>
+        <div class="map-container">
+          <iframe title="NTA на карте"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d189.5!2d69.2324334!3d41.2849513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b302891e37b%3A0x6d6b68cb228cdfe5!2sNew%20Tex%20Alliance%20NTA!5e1!3m2!1sru!2sus!4v1"
-            width="400" height="200" style="border:0;" allowfullscreen="" loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
       </div>
-      <div class="contact-and-footer-wrp">
-        <div class="footer-col">
-          <h3 data-i18n="footerContacts">Контакты</h3>
-          <ul class="footer-list">
-            <!-- <li><span class="icon">📍</span><span class="text" data-i18n="footerAddress">г. Ташкент, ул.
-              Безопасности,1</span></li> -->
-            <span class="text footer-phones-wrp">
-              <a href="tel:+998977517886" class="tel-link">+998 97 751 78 86</a>
-              <a href="tel:+998935491332" class="tel-link">+998 93 549 13 32</a>
-              <a href="tel:+998971557640" class="tel-link">+998 97 155 76 40</a>
-              <a href="tel:+998977723366" class="tel-link">+998 97 772 33 66</a>
-              <a href="tel:+998977666668" class="tel-link">+998 97 766 66 68</a>
-            </span>
-            </li>
-          </ul>
-        </div>
-        <div class="footer-big-logo">
-          <img style="width: 200px; overflow: hidden;" src="./LOGO NTA.png" alt="">
-        </div>
-      </div>
+
       <div class="footer-col">
-        <h3 data-i18n="footerHoursTitle">Режим работы:</h3>
-        <nav>
-          <li data-i18n="workDays">ПОНЕДЕЛЬНИК - ПЯТНИЦА 09:00 - 18:00</li>
-          <li data-i18n="saturday">СУББОТА: 09:00 - 15:00</li>
-          <li data-i18n="sunday">ВОСКРЕСЕНЬЕ - ВЫХОДНОЙ</li>
-        </nav>
+        <h2 class="footer-heading" data-i18n="footerContacts">Контакты</h2>
+        <ul class="footer-phones">
+          <li><a href="tel:+998977517886" class="tel-link">+998 97 751 78 86</a></li>
+          <li><a href="tel:+998935491332" class="tel-link">+998 93 549 13 32</a></li>
+          <li><a href="tel:+998971557640" class="tel-link">+998 97 155 76 40</a></li>
+          <li><a href="tel:+998977723366" class="tel-link">+998 97 772 33 66</a></li>
+          <li><a href="tel:+998977666668" class="tel-link">+998 97 766 66 68</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://t.me/ntauz" target="_blank" rel="noopener" class="social-link">Telegram · UZ</a>
+          <a href="https://t.me/ntachina" target="_blank" rel="noopener" class="social-link">Telegram · 中文</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading" data-i18n="footerHoursTitle">Режим работы</h2>
+        <ul class="hours-list">
+          <li><span data-i18n="workDaysLabel">Пн – Пт</span><b>09:00 – 18:00</b></li>
+          <li><span data-i18n="saturdayLabel">Суббота</span><b>09:00 – 15:00</b></li>
+          <li><span data-i18n="sundayLabel">Воскресенье</span><b data-i18n="dayOff">Выходной</b></li>
+        </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p data-i18n="footerRights">&copy; 2026 ООО New Tex Alliance. Все права защищены.</p>
+      <p data-i18n="footerRights">© 2026 ООО «New Tex Alliance». Все права защищены.</p>
     </div>
   </footer>
+  </div>
 
   <a href="tel:+998977517886" class="float-call" aria-label="Позвонить">
     <span class="pulse-ring"></span>
-    <span class="pulse-ring delay"></span>
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-      <path
-        d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"
-        fill="#ffffff" />
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" fill="#ffffff"/>
     </svg>
   </a>
 
-  <script src="script.js"></script>
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр фото">
+    <button class="lb-btn lb-close" type="button" aria-label="Закрыть">&times;</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Предыдущее">&#8249;</button>
+    <img class="lb-img" alt="">
+    <button class="lb-btn lb-next" type="button" aria-label="Следующее">&#8250;</button>
+    <p class="lb-caption"></p>
+  </dialog>
+
+  <script src="script.js" defer></script>
 </body>
 
 </html>
