@@ -703,6 +703,8 @@
         show(btns.indexOf(btn));
       }
       lb.showModal();
+      // фокус на само окно, а не на крестик — без лишней красной обводки
+      lb.focus({ preventScroll: true });
       document.body.style.overflow = 'hidden';
     });
 
